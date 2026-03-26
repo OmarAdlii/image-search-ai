@@ -130,14 +130,7 @@ image_search/
 
 ---
 
-## 🔥 Next Steps
 
-* Extract embeddings using CLIP
-* Store vectors in Qdrant
-* Build FastAPI endpoint `/search-by-image`
-* Integrate with frontend
-
----
 
 ## 💡 Tech Stack
 
@@ -150,4 +143,4 @@ image_search/
 
 ## 👨‍💻 Author
 
-Omar Adli
+Omar Adly
