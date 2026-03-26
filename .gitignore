@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+venv/
+qdrant_storage/
+search_env/
