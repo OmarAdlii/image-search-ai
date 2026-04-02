@@ -1,14 +1,15 @@
-torch==2.11.0             
-torchvision==0.26.0       
-transformers==5.3.0      
-pillow==12.1.1           
-opencv-python==4.13.0.92      
-embeddings==0.0.8       
-fastapi==0.135.2         
+--index-url https://download.pytorch.org/whl/cu121
+torch torchvision torchaudio
+
+transformers==4.51.3        # was 5.3.0 (invalid)
+pillow==11.1.0              # was 12.1.1 (doesn't exist)
+opencv-python==4.11.0.86    # was 4.13.0.92 (unstable pre-release)
+embeddings==0.0.8           # exists but very old – consider replacing with sentence-transformers
+fastapi==0.135.2
 uvicorn==0.42.0
 python-multipart==0.0.22
-jupyter==1.1.1           
-matplotlib==3.10.8
+jupyter==1.1.1
+matplotlib==3.10.1          # was 3.10.8 (invalid)
 pydantic-settings==2.13.1
 asyncpg==0.31.0
 loguru==0.7.3

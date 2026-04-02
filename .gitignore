@@ -3,4 +3,4 @@ __pycache__/
 .env
 venv/
 qdrant_storage/
-search_env/
+srenv/
