@@ -1,7 +1,7 @@
 [project]
-name = "image_search"
+name = "search-system"
 version = "0.1.0"
-description = "Image and text search system"
+description = "Search System that can search by images or by text"
 authors = [{name = "Omar Adly"}]
 dependencies = []
 
