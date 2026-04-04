@@ -19,3 +19,5 @@ qdrant-client
 sentence-transformers
 beautifulsoup4
 requests 
+selenium
+webdriver-manager
