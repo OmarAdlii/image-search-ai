@@ -1,0 +1,5 @@
+app
+data
+notebooks
+qdrant_storage
+srenv
