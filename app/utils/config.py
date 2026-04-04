@@ -20,7 +20,7 @@ class Settings(BaseSettings):
 
     
     class Config:
-        env_file = r"E:\snapdeal\image_search\app\.env"
+        env_file = ".env"
         env_file_encoding = "utf-8"
 
 

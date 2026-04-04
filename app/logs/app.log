@@ -1899,3 +1899,13 @@ vectors
 2026-04-04 13:30:30 | INFO     | routers.search:68 | Search completed | found=10
 2026-04-04 13:31:22 | INFO     | routers.search:68 | Search completed | found=10
 2026-04-04 13:32:10 | INFO     | routers.search:68 | Search completed | found=10
+2026-04-04 20:12:01 | INFO     | main:38 | Shutting down...
+2026-04-04 20:13:14 | INFO     | main:33 | Starting up...
+2026-04-04 20:13:14 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-04 20:13:14 | INFO     | models.database:44 | Collection products already exists.
+2026-04-04 20:13:14 | INFO     | main:36 | Application ready
+2026-04-04 20:13:14 | INFO     | main:38 | Shutting down...
+2026-04-04 20:13:31 | INFO     | main:33 | Starting up...
+2026-04-04 20:13:31 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-04 20:13:31 | INFO     | models.database:44 | Collection products already exists.
+2026-04-04 20:13:31 | INFO     | main:36 | Application ready
