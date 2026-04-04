@@ -6,4 +6,6 @@ qdrant_storage/
 srenv/
 data/products/*
 data/search/*
-logs/*
+app/logs/*
+logs/
+app.log

@@ -1,2 +1,2 @@
-from .embedder import ImageEmbedder
-from .database import init_client, _ensure_collection, insert_product, search_similar
+from .embedder import ImageTextEmbedder
+from .database import search_similar_text, search_similar_image, insert_product, init_client

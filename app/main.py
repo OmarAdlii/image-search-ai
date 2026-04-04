@@ -32,7 +32,7 @@ logger.add(
 async def lifespan(app: FastAPI):
     logger.info("Starting up...")
     embedder.initialize()
-    init_client()
+    await init_client()
     logger.info("Application ready")
     yield
     logger.info("Shutting down...")

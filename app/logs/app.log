@@ -1,2 +1,1901 @@
 2026-03-30 11:20:45 | INFO     | main:33 | Starting up...
 2026-03-30 11:20:45 | INFO     | models.database:25 | Qdrant client initialized: http://localhost:633
+2026-04-04 10:33:10 | INFO     | main:33 | Starting up...
+2026-04-04 10:33:10 | INFO     | main:36 | Application ready
+2026-04-04 10:34:59 | INFO     | main:38 | Shutting down...
+2026-04-04 10:35:19 | INFO     | main:33 | Starting up...
+2026-04-04 10:35:19 | INFO     | models.database:24 | Qdrant client initialized: http://192.168.1.109:6333/
+2026-04-04 10:35:52 | INFO     | main:33 | Starting up...
+2026-04-04 10:35:52 | INFO     | models.database:24 | Qdrant client initialized: http://192.168.1.109:6333/
+2026-04-04 10:38:22 | INFO     | main:33 | Starting up...
+2026-04-04 10:38:22 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-04 10:38:24 | INFO     | models.database:42 | Collection products created with image_dim=768 & text_dim=768
+2026-04-04 10:38:24 | INFO     | main:36 | Application ready
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 0, 'vectors': {'im...13_3_Inch___8_RAM___1'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.080749511718... -0.021041179075837135]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 1, 'vectors': {'im...ers_for_Men_and_Women'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.032958984375..., -0.03962377458810806]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 2, 'vectors': {'im...er_Nut__Nickel_Plated'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.076904296875... -0.025785746052861214]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 3, 'vectors': {'im...: '3', 'name': 'Activ'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.020309448242..., -0.03301385045051575]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 4, 'vectors': {'im..._Vinyl_Skin__15_inch_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.01637268066... -0.047541651874780655]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 5, 'vectors': {'im..._Vinyl_Skin__15_inch_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.016403198242..., -0.04528065025806427]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 6, 'vectors': {'im..._Vinyl_Skin__13_inch_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.000258922576..., -0.03329365327954292]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 7, 'vectors': {'im... '7', 'name': 'adidas'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.00284576416..., -0.05594857782125473]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 8, 'vectors': {'im...ame': 'American_Eagle'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.02861022949..., -0.01783103123307228]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 9, 'vectors': {'im...: '9', 'name': 'Amoun'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.047882080078...-0.0058036199770867825]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 10, 'vectors': {'i...'10', 'name': 'Andora'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.014068603515... -0.012897244654595852]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 11, 'vectors': {'i...: '11', 'name': 'Anta'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.055938720703..., -0.01624908111989498]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 12, 'vectors': {'i...CPU_and_10_core_GPU__'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.060394287109..., -0.06113734096288681]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 13, 'vectors': {'i...core_GPU__Built_for_A'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.078186035156..., -0.05441202595829964]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 14, 'vectors': {'i..._CPU_and_10_core_GPU_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.068542480468...3, -0.0661456510424614]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 15, 'vectors': {'i...or_Apple_Intelligence'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.044464111328..., -0.05420877784490585]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 16, 'vectors': {'i...or_Apple_Intelligence'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.061279296875..., -0.05038781464099884]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 17, 'vectors': {'i...0_core_CPU_and_10_cor'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.074951171875..., -0.06549833714962006]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 18, 'vectors': {'i...8_core_CPU_and_7_core'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.084594726562... -0.056641072034835815]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 19, 'vectors': {'i..._Unisex_Water_Shoes_f'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.024948120117..., 0.004628683906048536]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:17 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 20, 'vectors': {'i...R5X_16GB___1TB_SSD_RT'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.076110839843..., -0.03649403899908066]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 21, 'vectors': {'i...16GB_DDR5_1TB_SSD_Qua'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.113220214843..., -0.06484868377447128]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 22, 'vectors': {'i..._1TB_SSD_Intel__Arc__'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.098693847656..., -0.05228183791041374]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 23, 'vectors': {'i..._16GB_LPDDR5X___1TB_S'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.10546875, -0..., -0.05923377722501755]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 24, 'vectors': {'i...78_100__32GB_LPDDR5X_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.10546875, -0... -0.054704464972019196]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 25, 'vectors': {'i...DR5X_14_0__3K__2880_x'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.03369140625,... -0.039101410657167435]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 26, 'vectors': {'i... 'name': 'A_P__French'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.031158447265...6, -0.0196588896214962]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 27, 'vectors': {'i... 'name': 'Ben_Johnson'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.028488159179..., -0.01651700772345066]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 28, 'vectors': {'i... 'name': 'Beyolezi_AN'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.062438964843...5, -0.0620352104306221]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 29, 'vectors': {'i...Pumps_shoes_For_Women'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.032104492187... -0.016278304159641266]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 30, 'vectors': {'i...0', 'name': 'Bluebird'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.035247802734..., -0.05071296542882919]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 31, 'vectors': {'i...', 'name': 'Boolavard'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.030212402343... -0.023547347635030746]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 32, 'vectors': {'i...2', 'name': 'BRISK_EG'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.026580810546..., -0.03048739582300186]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 33, 'vectors': {'i...': '33', 'name': 'B_W'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.059814453125..., -0.06360796838998795]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 34, 'vectors': {'i...ls_Fully_Imported___U'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.02783203125,... -0.006090477108955383]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 35, 'vectors': {'i...'name': 'CLD_Menswear'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.029724121093..., -0.05693089962005615]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 36, 'vectors': {'i...e_3_Way_Female__5PCS_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.063110351562..., -0.03326971083879471]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 37, 'vectors': {'i... '37', 'name': 'C_F_S'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.047515869140..., -0.05205228179693222]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 38, 'vectors': {'i...re_7_240H___NVIDIA_Ge'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.112731933593..., -0.04376094415783882]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 39, 'vectors': {'i...Cores__NVIDIA_GeForce'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.088989257812... -0.034504394978284836]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 40, 'vectors': {'i...s__8GB_DDR5_5200_RAM_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.036926269531... -0.041011884808540344]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 41, 'vectors': {'i...es__16GB_DDR5_5200_RA'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.036926269531... -0.033996786922216415]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 42, 'vectors': {'i..._256GB_13_3_FHD_Touch'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.091369628906...4, -0.0224537942558527]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 43, 'vectors': {'i...920_x_1080___Intel_Co'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.092407226562... -0.024614019319415092]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 44, 'vectors': {'i..._16GB_RAM__512GB_ssd_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.072570800781... -0.025759460404515266]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 45, 'vectors': {'i...__13_3in_FHD_1920x108'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.083557128906... -0.015380294062197208]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 46, 'vectors': {'i...20_x_1080___Intel_Cor'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.044891357421..., -0.02712349407374859]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 47, 'vectors': {'i...__FHD__1920_x_1080___'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.106323242187... -0.020578520372509956]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 48, 'vectors': {'i...0310U__16GB_RAM__512G'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.053039550781... -0.024810517206788063]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 49, 'vectors': {'i..._1080___Intel_i5_1145'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.113403320312... -0.012459233403205872]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 50, 'vectors': {'i...Laptop__Intel_Core_i5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.113220214843..., -0.03621046245098114]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 51, 'vectors': {'i...GHz__16GB_RAM__256GB_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.079772949218..., -0.01855509541928768]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 52, 'vectors': {'i...PC__Intel_Core_i5_835'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.060211181640... -0.022376997396349907]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 53, 'vectors': {'i..._5th_Gen_and_4_GB_Ram'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.099731445312..., -0.03819725289940834]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 54, 'vectors': {'i...B__4_GB____E6430_14in'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.074096679687..., -0.03102210909128189]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 55, 'vectors': {'i...M__1TB_HDD__Nvidia_Ge'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.116516113281..., -0.04458212852478027]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 56, 'vectors': {'i...GB_SSD__8GB_RAM__Rade'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.103759765625... -0.014837962575256824]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:18 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 57, 'vectors': {'i..._i5_1335U___2TB_SSD_H'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.07568359375,..., -0.04296591505408287]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 58, 'vectors': {'i..._i7_1355U___1TB_SSD_H'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.07568359375,..., -0.04134931415319443]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 59, 'vectors': {'i...__8GB_RAM__512GB_SSD_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.100341796875... -0.038250215351581573]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 60, 'vectors': {'i..._FullHD_W11P_Portable'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.097717285156..., -0.04519446939229965]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 61, 'vectors': {'i..._FHD_W11P_Laptop_CNT0'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.107666015625..., -0.05594391003251076]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 62, 'vectors': {'i...'62', 'name': 'Desert'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.010726928710..., 0.039526380598545074]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 63, 'vectors': {'i...ame': 'Desert_Essence'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.046295166015..., 0.009870525449514389]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 64, 'vectors': {'i...'64', 'name': 'Disney'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.00368309020..., 0.004175044596195221]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 65, 'vectors': {'i...RAM__256GB_SSD__Windo'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.10107421875,... -0.043185826390981674]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 66, 'vectors': {'i...lver_Foil_and_Marble_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.05517578125,..., -0.02285502851009369]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 67, 'vectors': {'i...e': 'Express_Footwear'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.057647705078... -0.030393706634640694]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 68, 'vectors': {'i...': 'Fayrouz_Jewellery'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.022003173828... -0.019578276202082634]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 69, 'vectors': {'i...69', 'name': 'Firefly'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.00362586975...645, -0.00691525824368]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 70, 'vectors': {'i..._Vinyl_Skin__13_inch_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.016647338867... -0.053350768983364105]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 71, 'vectors': {'i...ocessor_16GB_RAM_512G'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.046081542968..., -0.02944573201239109]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 72, 'vectors': {'i...: 'Generic_45cm_Ruler'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.009223937988... 0.0031146579422056675]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 73, 'vectors': {'i...': 'Gennaro_De_Libero'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.015167236328... -0.018665025010704994]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 74, 'vectors': {'i...6_10_IPS_Display__Int'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.077941894531... -0.025842968374490738]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 75, 'vectors': {'i...___NVIDIA_GeForce_RTX'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.060485839843..., -0.01702055335044861]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 76, 'vectors': {'i... 'name': 'Gordon_Muir'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.052337646484... -0.023917915299534798]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 77, 'vectors': {'i...'77', 'name': 'grinta'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.003959655761..., -0.07304735481739044]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 78, 'vectors': {'i...'name': 'Harlan_Coben'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.00756072998..., -0.05431949719786644]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 79, 'vectors': {'i...usiness_Laptop__8th_G'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.117309570312..., -0.04695366322994232]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 80, 'vectors': {'i..., 'name': 'Hero_Basic'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.01369476318..., -0.05235251039266586]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 81, 'vectors': {'i...B_HDD__4GB_DDR4__Inte'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.105895996093..., -0.03602651506662369]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 82, 'vectors': {'i...indows_10_Home_Laptop'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.089294433593... -0.037653736770153046]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 83, 'vectors': {'i..._4GHz_4_0GHz__16GB_RA'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.102294921875... -0.013853597454726696]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 84, 'vectors': {'i...z_4_0GHz__16GB_RAM__5'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.1064453125, ... -0.025804290547966957]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 85, 'vectors': {'i...__AMD_Ryzen_5_3500U__'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.089599609375... -0.053108859807252884]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 86, 'vectors': {'i...DDR4__win_10_PRO_with'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.081481933593..., -0.03628917038440704]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 87, 'vectors': {'i...MD_Radeon_Graphics__1'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.097778320312..., -0.05187371000647545]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 88, 'vectors': {'i...1DM_3200_Graphics_Car'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.094421386718..., -0.05184795707464218]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 89, 'vectors': {'i...ntel_Graphics__15_6__'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.098327636718..., -0.04836307838559151]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 90, 'vectors': {'i...__512GB_SSD__RTX_5050'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.091003417968... -0.020418915897607803]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 91, 'vectors': {'i..._SSD__AMD_Radeon_820M'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.106506347656..., -0.04419080540537834]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 92, 'vectors': {'i..._Intel_Iris_Xe_Graphi'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.121520996093..., -0.05052727460861206]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 93, 'vectors': {'i...h__16GB_LPDDR5x__bg10'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.112915039062... -0.044516969472169876]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:19 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 94, 'vectors': {'i...pdragon_X_Elite_X1E_7'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.117980957031... -0.030464261770248413]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 95, 'vectors': {'i...16_Core__PCI_1TB_SSD_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.068420410156..., -0.04545794799923897]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 96, 'vectors': {'i...14_Cores__6GB_GDDR6_N'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.10791015625,... -0.038065437227487564]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 97, 'vectors': {'i...12_Cores__6GB_GDDR6_N'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.10791015625,..., -0.03891424089670181]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 98, 'vectors': {'i...__16_GB_RAM__512_GB_S'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.099060058593... -0.032010406255722046]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 99, 'vectors': {'i...420H__NVIDIA_GeForce_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.101318359375..., -0.03512655943632126]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 100, 'vectors': {'...am__512GB_SSD__GF_RTX'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.108825683593... -0.021309327334165573]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 101, 'vectors': {'...m__512GB_SSD__RTX_405'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.108825683593... -0.029446814209222794]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 102, 'vectors': {'..._GDDR6_NVIDIA_GeForce'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.10791015625,... -0.025327639654278755]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 103, 'vectors': {'...ar_and_T_O_T_Programs'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.03674316406... -0.015449394471943378]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 104, 'vectors': {'...IPS_500_nits_90HZ__Re'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.105529785156...4, 0.00420160498470068]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 105, 'vectors': {'...me': 'Igloo_Books_Ltd'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.041656494140... -0.026821758598089218]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 106, 'vectors': {'...'106', 'name': 'Ingco'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.045593261718..., 0.010753423906862736]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 107, 'vectors': {'... '107', 'name': 'IQ_T'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.044250488281..., -0.04457903653383255]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 108, 'vectors': {'...ame': 'ISTANBUL_MODEL'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.021530151367..., -0.04887624457478523]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 109, 'vectors': {'...name': 'Itzik_Ben_Gan'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.034240722656..., -0.04425705969333649]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 110, 'vectors': {'... 'name': 'Jason_Rohan'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.018875122070... -0.041082948446273804]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 111, 'vectors': {'...11', 'name': 'JAZZEEL'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.031036376953..., -0.07135157287120819]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 112, 'vectors': {'...12', 'name': 'Jellies'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.049621582031..., -0.04771972820162773]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 113, 'vectors': {'...: 'John_Patrick_Green'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.01203155517..., -0.03186626732349396]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 114, 'vectors': {'...olor_Unique_and_Attra'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.02037048339... -0.024067698046565056]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 115, 'vectors': {'...KEY_14MM_KING_TOOLS_T'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.079528808593... -0.016469595953822136]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 116, 'vectors': {'... 'name': 'KJ_Keep_Joy'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.016647338867..., -0.05717546120285988]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 117, 'vectors': {'...350U__16GB_DDR4_RAM__'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.047943115234... -0.023460114374756813]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 118, 'vectors': {'...1TB_SSD_Hard_Drive___'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.073913574218..., 0.006229698657989502]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 119, 'vectors': {'...B_DDR3_320GB_Hdd_Dvd_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.096557617187..., -0.01495859120041132]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 120, 'vectors': {'...4in_8_0GB_RAM_256_SSD'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.098754882812..., -0.03502155467867851]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 121, 'vectors': {'...DDR4_3200__Display__1'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.107849121093..., -0.03512205183506012]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 122, 'vectors': {'...2GB_SSD__Intel_UHD_Gr'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.049682617187..., -0.03330088034272194]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 123, 'vectors': {'...R5__512GB_SSD__15_3__'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.073547363281..., -0.02951151877641678]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 124, 'vectors': {'...16GB_RAM__512GB_SSD_I'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.103271484375... -0.031129656359553337]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 125, 'vectors': {'...i7_13620H_16GB_RAM_51'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.1279296875, ... -0.031163616105914116]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 126, 'vectors': {'...D__15_3__WUXGA_1920_x'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.119018554687..., -0.04062182083725929]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 127, 'vectors': {'..._15_6__FHD__250nits__'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.109375, -0.0... -0.035425007343292236]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 128, 'vectors': {'...res__16GB_RAM_DDR5_48'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.094665527343..., -0.04091454669833183]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 129, 'vectors': {'...__16GB_RAM_1TB_SSD__R'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.10009765625,... -0.035835690796375275]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 130, 'vectors': {'..._9_275HX__64GB_RAM__2'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.094421386718... -0.032670557498931885]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:20 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 131, 'vectors': {'...__512GB_SSD__RTX_5050'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.137329101562... -0.033503394573926926]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 132, 'vectors': {'...X__NVIDIA_GeForce_RTX'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.130249023437..., -0.03360624238848686]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 133, 'vectors': {'...HX__NVIDIA_GeForce_RT'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.123046875, -..., -0.04095315933227539]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 134, 'vectors': {'...B_RAM__512GB_SSD__RTX'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.098510742187..., -0.03709914907813072]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 135, 'vectors': {'...B_RAM_512GB_SSD__RTX_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.098510742187..., -0.03452195227146149]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 136, 'vectors': {'...B_RAM_512GB_SSD__RTX_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.124145507812..., -0.03673261031508446]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 137, 'vectors': {'...SSD__RTX_3050_6GB__15'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.1259765625, ... -0.038793280720710754]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 138, 'vectors': {'...ip__LA1__NVIDIA_GeFor'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.1259765625, ... -0.061821673065423965]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 139, 'vectors': {'...GB_RAM__512GB_SSD__RT'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.126342773437..., -0.03368310257792473]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 140, 'vectors': {'...X_14_Cores__AI_Chip__'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.14208984375,..., -0.05992931127548218]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 141, 'vectors': {'...X__16GB_DDR5_RAM__1TB'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.127197265625..., -0.04614115506410599]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 142, 'vectors': {'...X__16GB_DDR5_RAM__512'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.118835449218..., -0.04484659060835838]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 143, 'vectors': {'..._SSD__RTX_4050_6GB_15'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.122436523437..., -0.04057727009057999]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 144, 'vectors': {'...5_125U__16GB__512GB__'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.084045410156... -0.054761238396167755]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 145, 'vectors': {'...tra_5_125U_2X_8GB_SO_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.128540039062... -0.049430254846811295]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 146, 'vectors': {'...play__10_Core__Intel_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.091796875, -... -0.048101019114255905]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 147, 'vectors': {'...__Intel_i7_1355U_10_C'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.103454589843..., -0.06851314753293991]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 148, 'vectors': {'...er_T_Balloon___Silver'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.055603027343...-0.0002702024357859045]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 149, 'vectors': {'...149', 'name': 'MADYOS'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.034118652343...7, -0.0216684453189373]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 150, 'vectors': {'...vities_Grade_5_Book_T'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.008590698242... -0.025392629206180573]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 151, 'vectors': {'...ook___Multi_Color_255'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.001869201660..., -0.03824923560023308]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 152, 'vectors': {'...ook___Multi_Color_256'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.002506256103..., -0.03987671434879303]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 153, 'vectors': {'...ook___Multi_Color_313'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.016357421875...1, -0.0351707898080349]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 154, 'vectors': {'...ightweight__Comfortab'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.034973144531... -0.013199216686189175]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 155, 'vectors': {'...esistant___Colors__Wh'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.011390686035... -0.013677539303898811]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 156, 'vectors': {'...8____Premium_Quality_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.030899047851..., 0.003323380369693041]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 157, 'vectors': {'...al_Fashion_Streetwear'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.035614013671..., -0.01933557167649269]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 158, 'vectors': {'...n___Breathable_Suede_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.035308837890... -0.009621725417673588]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 159, 'vectors': {'...159', 'name': 'Mintra'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.030456542968... -0.047902584075927734]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 160, 'vectors': {'...ame': 'Monica_Sweeney'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.038055419921..., -0.04529115930199623]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 161, 'vectors': {'...', 'name': 'morinella'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.00037550926..., -0.03224654868245125]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 162, 'vectors': {'...162', 'name': 'MQBMQB'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.02949523925..., -0.04758059233427048]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 163, 'vectors': {'...y__Intel_Core_Ultra_7'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.081848144531... -0.022823680192232132]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 164, 'vectors': {'...adeon_Graphics__14in_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.095703125, -..., -0.03934250399470329]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 165, 'vectors': {'...'M_D__Newberg__Andrew'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.04116821289..., -0.05647289380431175]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 166, 'vectors': {'... 'name': 'New_Balance'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.052703857421... -0.013474824838340282]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 167, 'vectors': {'...', 'name': 'Now_Shoes'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.053466796875..., -0.04967300966382027]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 168, 'vectors': {'...': '168', 'name': 'OX'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.00107383728..., -0.05799596756696701]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 169, 'vectors': {'...', 'name': 'Palladium'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.051818847656..., 0.006965841166675091]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:21 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 170, 'vectors': {'...rocessor_16GB_RAM_512'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.046081542968... -0.026095101609826088]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 171, 'vectors': {'... '171', 'name': 'PUMA'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.030303955078... -0.023800190538167953]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 172, 'vectors': {'...172', 'name': 'Reebok'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.000240087509..., -0.05757598578929901]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 173, 'vectors': {'... 'name': 'ROMBA_SPORT'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.037780761718... -0.040910761803388596]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 174, 'vectors': {'...74', 'name': 'Rotring'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.054443359375... -0.023984013125300407]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 175, 'vectors': {'...mes_And_Pool___Multi_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.015533447265..., 0.005643776152282953]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 176, 'vectors': {'...176', 'name': 'Runner'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.014183044433... -0.005525882355868816]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 177, 'vectors': {'... '177', 'name': 'SEGA'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.020690917968... -0.042889513075351715]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 178, 'vectors': {'...78', 'name': 'SHOWDAY'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.01875305175...4, -0.0354776605963707]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 179, 'vectors': {'...T_10S_Stand__for_Tabl'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.106079101562... -0.046861790120601654]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 180, 'vectors': {'...'S_W_A_T___DVD__2003_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.02346801757..., -0.05586695671081543]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 181, 'vectors': {'...s_Hot___Lemon_T_Rolls'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.061096191406..., -0.01526071596890688]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 182, 'vectors': {'...Testa_Toro_TESTA_TORO'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.017486572265... -0.013243588618934155]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 183, 'vectors': {'..._Compact__Red_Switche'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.066101074218... -0.003863159567117691]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 184, 'vectors': {'...'name': 'TIGHT_STITCH'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.03842163085... -0.055725909769535065]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 185, 'vectors': {'...for_Reno_8T_5G__Blue_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.084167480468..., -0.04871046543121338]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 186, 'vectors': {'...186', 'name': 'Tuelip'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.056884765625... -0.012142851017415524]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 187, 'vectors': {'...': '187', 'name': 'T_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.04580688476... -0.028755217790603638]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 188, 'vectors': {'..._Cloth_32___16___48cm'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.048187255859..., -0.03611401468515396]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 189, 'vectors': {'...isex_School_Backpack_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.027114868164...3, -0.0686328336596489]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 190, 'vectors': {'...Keyboard___Red_Switch'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.061096191406... -0.014011980034410954]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 191, 'vectors': {'...n_systems__30_pieces_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.060485839843... -0.015775268897414207]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 192, 'vectors': {'...le_with_Large_T_Track'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.059814453125..., -0.03569770231842995]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 193, 'vectors': {'..._Track_Slide_Letter_T'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.053527832031..., -0.01818845234811306]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 194, 'vectors': {'...Nut_with_Hole_8m_5pcs'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.077758789062... -0.027402175590395927]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 195, 'vectors': {'...T_Type_plug_connector'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.020919799804..., -0.02936062589287758]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 196, 'vectors': {'...'name': 'T__Bamthaler'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [-0.04483032226..., -0.03399374336004257]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 197, 'vectors': {'... 'name': 'T__Pullaiah'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.008621215820..., -0.03630758076906204]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 198, 'vectors': {'...'name': 'Under_Armour'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.026321411132... -0.036197055131196976]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 199, 'vectors': {'...'199', 'name': 'UNI_T'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.030792236328... -0.015555592253804207]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 200, 'vectors': {'...'200', 'name': 'USHOP'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.076354980468..., -0.04203048348426819]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 201, 'vectors': {'...01', 'name': 'VInITTO'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.032806396484... -0.032646313309669495]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 202, 'vectors': {'...ble___Shock_Absorptio'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.032379150390..., 0.018785566091537476]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 203, 'vectors': {'...her_Block_Heeled_Pump'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.056304931640... -0.029552964493632317]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 204, 'vectors': {'...'__________T______16_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.069274902343... -0.033297356218099594]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 205, 'vectors': {'...___________TESTA_TORO'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.025787353515..., -0.02162165939807892]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:47:22 | WARNING  | routers.products:51 | Invalid image: 2 validation errors for PointStruct
+vector
+  Field required [type=missing, input_value={'id': 206, 'vectors': {'...3________T_SBA_90013_'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+vectors
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'image': [0.006977081298...2, -0.0583438016474247]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+2026-04-04 11:58:03 | INFO     | main:38 | Shutting down...
+2026-04-04 11:59:04 | INFO     | main:33 | Starting up...
+2026-04-04 11:59:04 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-04 11:59:04 | INFO     | models.database:44 | Collection products already exists.
+2026-04-04 11:59:04 | INFO     | main:36 | Application ready
+2026-04-04 11:59:17 | INFO     | models.database:73 | Inserted | id=0 name=2017_Light_Laptop__i5___Powerful_5th_Generation_Processor__13_3_Inch___8_RAM___1
+2026-04-04 11:59:17 | INFO     | routers.products:47 | Product inserted | id=0 name=2017_Light_Laptop__i5___Powerful_5th_Generation_Processor__13_3_Inch___8_RAM___1
+2026-04-04 11:59:18 | INFO     | models.database:73 | Inserted | id=1 name=2025_Fashion_Casual_Sneakers_for_Men_and_Women
+2026-04-04 11:59:18 | INFO     | routers.products:47 | Product inserted | id=1 name=2025_Fashion_Casual_Sneakers_for_Men_and_Women
+2026-04-04 11:59:18 | INFO     | models.database:73 | Inserted | id=2 name=30_Pcs_3030_Series_M3_T_Nuts__T_Slot_Nut_Hammer_Head_Fastener_Nut__Nickel_Plated
+2026-04-04 11:59:18 | INFO     | routers.products:47 | Product inserted | id=2 name=30_Pcs_3030_Series_M3_T_Nuts__T_Slot_Nut_Hammer_Head_Fastener_Nut__Nickel_Plated
+2026-04-04 11:59:18 | INFO     | models.database:73 | Inserted | id=3 name=Activ
+2026-04-04 11:59:18 | INFO     | routers.products:47 | Product inserted | id=3 name=Activ
+2026-04-04 11:59:18 | INFO     | models.database:73 | Inserted | id=4 name=Add_Ons_For_Laptop_Artwork__12_Vinyl_Skin__15_inch_
+2026-04-04 11:59:18 | INFO     | routers.products:47 | Product inserted | id=4 name=Add_Ons_For_Laptop_Artwork__12_Vinyl_Skin__15_inch_
+2026-04-04 11:59:18 | INFO     | models.database:73 | Inserted | id=5 name=Add_Ons_For_Laptop_Artwork__1_Vinyl_Skin__15_inch_
+2026-04-04 11:59:18 | INFO     | routers.products:47 | Product inserted | id=5 name=Add_Ons_For_Laptop_Artwork__1_Vinyl_Skin__15_inch_
+2026-04-04 11:59:18 | INFO     | models.database:73 | Inserted | id=6 name=Add_Ons_For_Laptop_Marble__1_Vinyl_Skin__13_inch_
+2026-04-04 11:59:18 | INFO     | routers.products:47 | Product inserted | id=6 name=Add_Ons_For_Laptop_Marble__1_Vinyl_Skin__13_inch_
+2026-04-04 11:59:18 | INFO     | models.database:73 | Inserted | id=7 name=adidas
+2026-04-04 11:59:18 | INFO     | routers.products:47 | Product inserted | id=7 name=adidas
+2026-04-04 11:59:19 | INFO     | models.database:73 | Inserted | id=8 name=American_Eagle
+2026-04-04 11:59:19 | INFO     | routers.products:47 | Product inserted | id=8 name=American_Eagle
+2026-04-04 11:59:19 | INFO     | models.database:73 | Inserted | id=9 name=Amoun
+2026-04-04 11:59:19 | INFO     | routers.products:47 | Product inserted | id=9 name=Amoun
+2026-04-04 11:59:19 | INFO     | models.database:73 | Inserted | id=10 name=Andora
+2026-04-04 11:59:19 | INFO     | routers.products:47 | Product inserted | id=10 name=Andora
+2026-04-04 11:59:19 | INFO     | models.database:73 | Inserted | id=11 name=Anta
+2026-04-04 11:59:19 | INFO     | routers.products:47 | Product inserted | id=11 name=Anta
+2026-04-04 11:59:19 | INFO     | models.database:73 | Inserted | id=12 name=Apple_2024_MacBook_Air__15_inch__Apple_M3_chip_with_8_core_CPU_and_10_core_GPU__
+2026-04-04 11:59:19 | INFO     | routers.products:47 | Product inserted | id=12 name=Apple_2024_MacBook_Air__15_inch__Apple_M3_chip_with_8_core_CPU_and_10_core_GPU__
+2026-04-04 11:59:19 | INFO     | models.database:73 | Inserted | id=13 name=Apple_2024_MacBook_Pro_Laptop_with_M4_Pro__14_core_CPU__20_core_GPU__Built_for_A
+2026-04-04 11:59:19 | INFO     | routers.products:47 | Product inserted | id=13 name=Apple_2024_MacBook_Pro_Laptop_with_M4_Pro__14_core_CPU__20_core_GPU__Built_for_A
+2026-04-04 11:59:19 | INFO     | models.database:73 | Inserted | id=14 name=Apple_2024_MacBook_Pro__14_inch__Apple_M4_chip_with_10_core_CPU_and_10_core_GPU_
+2026-04-04 11:59:19 | INFO     | routers.products:47 | Product inserted | id=14 name=Apple_2024_MacBook_Pro__14_inch__Apple_M4_chip_with_10_core_CPU_and_10_core_GPU_
+2026-04-04 11:59:19 | INFO     | models.database:73 | Inserted | id=15 name=Apple_2025_MacBook_Air_13_inch_Laptop_with_M4_chip__Built_for_Apple_Intelligence
+2026-04-04 11:59:19 | INFO     | routers.products:47 | Product inserted | id=15 name=Apple_2025_MacBook_Air_13_inch_Laptop_with_M4_chip__Built_for_Apple_Intelligence
+2026-04-04 11:59:19 | INFO     | models.database:73 | Inserted | id=16 name=Apple_2025_MacBook_Air_15_inch_Laptop_with_M4_chip__Built_for_Apple_Intelligence
+2026-04-04 11:59:19 | INFO     | routers.products:47 | Product inserted | id=16 name=Apple_2025_MacBook_Air_15_inch_Laptop_with_M4_chip__Built_for_Apple_Intelligence
+2026-04-04 11:59:20 | INFO     | models.database:73 | Inserted | id=17 name=Apple_2025_MacBook_Pro_14_2_inch_Laptop_with_M5_chip_with_10_core_CPU_and_10_cor
+2026-04-04 11:59:20 | INFO     | routers.products:47 | Product inserted | id=17 name=Apple_2025_MacBook_Pro_14_2_inch_Laptop_with_M5_chip_with_10_core_CPU_and_10_cor
+2026-04-04 11:59:20 | INFO     | models.database:73 | Inserted | id=18 name=Apple_Macbook_Air_2020_Model___13_Inch__Apple_M1_chip_with_8_core_CPU_and_7_core
+2026-04-04 11:59:20 | INFO     | routers.products:47 | Product inserted | id=18 name=Apple_Macbook_Air_2020_Model___13_Inch__Apple_M1_chip_with_8_core_CPU_and_7_core
+2026-04-04 11:59:20 | INFO     | models.database:73 | Inserted | id=19 name=assorted_colors_Quick_Dry_Swimming___Pool_Lightweight_Adult_Unisex_Water_Shoes_f
+2026-04-04 11:59:20 | INFO     | routers.products:47 | Product inserted | id=19 name=assorted_colors_Quick_Dry_Swimming___Pool_Lightweight_Adult_Unisex_Water_Shoes_f
+2026-04-04 11:59:20 | INFO     | models.database:73 | Inserted | id=20 name=ASUS_TUF_Gaming__FA401KH_RG019W__AMD_Ryzen__AI_7_350___LPDDR5X_16GB___1TB_SSD_RT
+2026-04-04 11:59:20 | INFO     | routers.products:47 | Product inserted | id=20 name=ASUS_TUF_Gaming__FA401KH_RG019W__AMD_Ryzen__AI_7_350___LPDDR5X_16GB___1TB_SSD_RT
+2026-04-04 11:59:20 | INFO     | models.database:73 | Inserted | id=21 name=ASUS_Vivobook_16__X1607QA_MB054W__Snapdragon__X_X1_26_100__16GB_DDR5_1TB_SSD_Qua
+2026-04-04 11:59:20 | INFO     | routers.products:47 | Product inserted | id=21 name=ASUS_Vivobook_16__X1607QA_MB054W__Snapdragon__X_X1_26_100__16GB_DDR5_1TB_SSD_Qua
+2026-04-04 11:59:20 | INFO     | models.database:73 | Inserted | id=22 name=ASUS_Zenbook_14__UX3405CA_PZ007W__Core__U7_255H__16GB_DDR5__1TB_SSD_Intel__Arc__
+2026-04-04 11:59:20 | INFO     | routers.products:47 | Product inserted | id=22 name=ASUS_Zenbook_14__UX3405CA_PZ007W__Core__U7_255H__16GB_DDR5__1TB_SSD_Intel__Arc__
+2026-04-04 11:59:20 | INFO     | models.database:73 | Inserted | id=23 name=ASUS_ZenBook_A14__UX3407QA_QD232W__Snapdragon__X_X1_26_100__16GB_LPDDR5X___1TB_S
+2026-04-04 11:59:20 | INFO     | routers.products:47 | Product inserted | id=23 name=ASUS_ZenBook_A14__UX3407QA_QD232W__Snapdragon__X_X1_26_100__16GB_LPDDR5X___1TB_S
+2026-04-04 11:59:20 | INFO     | models.database:73 | Inserted | id=24 name=ASUS_ZenBook_A14__UX3407RA_QD906W__Snapdragon__X_Elite_X1E_78_100__32GB_LPDDR5X_
+2026-04-04 11:59:20 | INFO     | routers.products:47 | Product inserted | id=24 name=ASUS_ZenBook_A14__UX3407RA_QD906W__Snapdragon__X_Elite_X1E_78_100__32GB_LPDDR5X_
+2026-04-04 11:59:20 | INFO     | models.database:73 | Inserted | id=25 name=ASUS_Zenbook_Duo_Intel_Core_Ultra_7_Processor_255H_32GB_LPDDR5X_14_0__3K__2880_x
+2026-04-04 11:59:20 | INFO     | routers.products:47 | Product inserted | id=25 name=ASUS_Zenbook_Duo_Intel_Core_Ultra_7_Processor_255H_32GB_LPDDR5X_14_0__3K__2880_x
+2026-04-04 11:59:21 | INFO     | models.database:73 | Inserted | id=26 name=A_P__French
+2026-04-04 11:59:21 | INFO     | routers.products:47 | Product inserted | id=26 name=A_P__French
+2026-04-04 11:59:21 | INFO     | models.database:73 | Inserted | id=27 name=Ben_Johnson
+2026-04-04 11:59:21 | INFO     | routers.products:47 | Product inserted | id=27 name=Ben_Johnson
+2026-04-04 11:59:21 | INFO     | models.database:73 | Inserted | id=28 name=Beyolezi_AN
+2026-04-04 11:59:21 | INFO     | routers.products:47 | Product inserted | id=28 name=Beyolezi_AN
+2026-04-04 11:59:21 | INFO     | models.database:73 | Inserted | id=29 name=Blocked_3CM_Pumps_shoes_For_Women
+2026-04-04 11:59:21 | INFO     | routers.products:47 | Product inserted | id=29 name=Blocked_3CM_Pumps_shoes_For_Women
+2026-04-04 11:59:21 | INFO     | models.database:73 | Inserted | id=30 name=Bluebird
+2026-04-04 11:59:21 | INFO     | routers.products:47 | Product inserted | id=30 name=Bluebird
+2026-04-04 11:59:21 | INFO     | models.database:73 | Inserted | id=31 name=Boolavard
+2026-04-04 11:59:21 | INFO     | routers.products:47 | Product inserted | id=31 name=Boolavard
+2026-04-04 11:59:21 | INFO     | models.database:73 | Inserted | id=32 name=BRISK_EG
+2026-04-04 11:59:21 | INFO     | routers.products:47 | Product inserted | id=32 name=BRISK_EG
+2026-04-04 11:59:21 | INFO     | models.database:73 | Inserted | id=33 name=B_W
+2026-04-04 11:59:21 | INFO     | routers.products:47 | Product inserted | id=33 name=B_W
+2026-04-04 11:59:21 | INFO     | models.database:73 | Inserted | id=34 name=Casual_Sneakers_for_Men_and_Women___Premium_Quality_Materials_Fully_Imported___U
+2026-04-04 11:59:21 | INFO     | routers.products:47 | Product inserted | id=34 name=Casual_Sneakers_for_Men_and_Women___Premium_Quality_Materials_Fully_Imported___U
+2026-04-04 11:59:22 | INFO     | models.database:73 | Inserted | id=35 name=CLD_Menswear
+2026-04-04 11:59:22 | INFO     | routers.products:47 | Product inserted | id=35 name=CLD_Menswear
+2026-04-04 11:59:22 | INFO     | models.database:73 | Inserted | id=36 name=Coaxial_Connector_Adapter_T_Shape_3_Way_Female__5PCS_
+2026-04-04 11:59:22 | INFO     | routers.products:47 | Product inserted | id=36 name=Coaxial_Connector_Adapter_T_Shape_3_Way_Female__5PCS_
+2026-04-04 11:59:22 | INFO     | models.database:73 | Inserted | id=37 name=C_F_S
+2026-04-04 11:59:22 | INFO     | routers.products:47 | Product inserted | id=37 name=C_F_S
+2026-04-04 11:59:22 | INFO     | models.database:73 | Inserted | id=38 name=Dell_2025_Gaming_Laptop___Alienware_16_Aurora___Intel_10_Core_7_240H___NVIDIA_Ge
+2026-04-04 11:59:22 | INFO     | routers.products:47 | Product inserted | id=38 name=Dell_2025_Gaming_Laptop___Alienware_16_Aurora___Intel_10_Core_7_240H___NVIDIA_Ge
+2026-04-04 11:59:22 | INFO     | models.database:73 | Inserted | id=39 name=DELL_G15_5530_Gaming_Laptop__13th_Intel_Core_i7_13650HX_14_Cores__NVIDIA_GeForce
+2026-04-04 11:59:22 | INFO     | routers.products:47 | Product inserted | id=39 name=DELL_G15_5530_Gaming_Laptop__13th_Intel_Core_i7_13650HX_14_Cores__NVIDIA_GeForce
+2026-04-04 11:59:22 | INFO     | models.database:73 | Inserted | id=40 name=Dell_Inspiron_14_7440_2n1_Laptop___Intel_Core_5_120U_10Cores__8GB_DDR5_5200_RAM_
+2026-04-04 11:59:22 | INFO     | routers.products:47 | Product inserted | id=40 name=Dell_Inspiron_14_7440_2n1_Laptop___Intel_Core_5_120U_10Cores__8GB_DDR5_5200_RAM_
+2026-04-04 11:59:22 | INFO     | models.database:73 | Inserted | id=41 name=Dell_Inspiron_14_7440_2n1_Laptop___Intel_Core_7_150U_10_Cores__16GB_DDR5_5200_RA
+2026-04-04 11:59:22 | INFO     | routers.products:47 | Product inserted | id=41 name=Dell_Inspiron_14_7440_2n1_Laptop___Intel_Core_7_150U_10_Cores__16GB_DDR5_5200_RA
+2026-04-04 11:59:22 | INFO     | models.database:73 | Inserted | id=42 name=Dell_Latitude_13_5300_2_in_1_8th_Gen__Core_i7_Ram_16_GB_SSD_256GB_13_3_FHD_Touch
+2026-04-04 11:59:22 | INFO     | routers.products:47 | Product inserted | id=42 name=Dell_Latitude_13_5300_2_in_1_8th_Gen__Core_i7_Ram_16_GB_SSD_256GB_13_3_FHD_Touch
+2026-04-04 11:59:23 | INFO     | models.database:73 | Inserted | id=43 name=Dell_Latitude_5300_2_in_1_Laptop__Touchscreen__13_3__FHD__1920_x_1080___Intel_Co
+2026-04-04 11:59:23 | INFO     | routers.products:47 | Product inserted | id=43 name=Dell_Latitude_5300_2_in_1_Laptop__Touchscreen__13_3__FHD__1920_x_1080___Intel_Co
+2026-04-04 11:59:23 | INFO     | models.database:73 | Inserted | id=44 name=Dell_Latitude_5300_Laptop__13_3__Intel_Core_i5_8365_Laptop__16GB_RAM__512GB_ssd_
+2026-04-04 11:59:23 | INFO     | routers.products:47 | Product inserted | id=44 name=Dell_Latitude_5300_Laptop__13_3__Intel_Core_i5_8365_Laptop__16GB_RAM__512GB_ssd_
+2026-04-04 11:59:23 | INFO     | models.database:73 | Inserted | id=45 name=Dell_Latitude_5300_Touchscreen_Laptop_with_Backlit_Keyboard__13_3in_FHD_1920x108
+2026-04-04 11:59:23 | INFO     | routers.products:47 | Product inserted | id=45 name=Dell_Latitude_5300_Touchscreen_Laptop_with_Backlit_Keyboard__13_3in_FHD_1920x108
+2026-04-04 11:59:23 | INFO     | models.database:73 | Inserted | id=46 name=Dell_Latitude_5310_2_in_1_Laptop_Touch_Screen_13_3__FHD__1920_x_1080___Intel_Cor
+2026-04-04 11:59:23 | INFO     | routers.products:47 | Product inserted | id=46 name=Dell_Latitude_5310_2_in_1_Laptop_Touch_Screen_13_3__FHD__1920_x_1080___Intel_Cor
+2026-04-04 11:59:23 | INFO     | models.database:73 | Inserted | id=47 name=Dell_Latitude_5310_2_in_1_Touchscreen_Business_Laptop__13_3__FHD__1920_x_1080___
+2026-04-04 11:59:23 | INFO     | routers.products:47 | Product inserted | id=47 name=Dell_Latitude_5310_2_in_1_Touchscreen_Business_Laptop__13_3__FHD__1920_x_1080___
+2026-04-04 11:59:23 | INFO     | models.database:73 | Inserted | id=48 name=Dell_Latitude_5410_14__FHD_Business_Laptop__Intel_Core_i5_10310U__16GB_RAM__512G
+2026-04-04 11:59:23 | INFO     | routers.products:47 | Product inserted | id=48 name=Dell_Latitude_5410_14__FHD_Business_Laptop__Intel_Core_i5_10310U__16GB_RAM__512G
+2026-04-04 11:59:23 | INFO     | models.database:73 | Inserted | id=49 name=Dell_Latitude_5420_Business_Laptop__14__FHD_Display__1920_x_1080___Intel_i5_1145
+2026-04-04 11:59:23 | INFO     | routers.products:47 | Product inserted | id=49 name=Dell_Latitude_5420_Business_Laptop__14__FHD_Display__1920_x_1080___Intel_i5_1145
+2026-04-04 11:59:23 | INFO     | models.database:73 | Inserted | id=50 name=Dell_Latitude_5490_Notebook_14__FHD__1920_x_1080__Business_Laptop__Intel_Core_i5
+2026-04-04 11:59:23 | INFO     | routers.products:47 | Product inserted | id=50 name=Dell_Latitude_5490_Notebook_14__FHD__1920_x_1080__Business_Laptop__Intel_Core_i5
+2026-04-04 11:59:23 | INFO     | models.database:73 | Inserted | id=51 name=Dell_Latitude_7400_Business_Laptop__Intel_Core_i7_8665u_3_2GHz__16GB_RAM__256GB_
+2026-04-04 11:59:23 | INFO     | routers.products:47 | Product inserted | id=51 name=Dell_Latitude_7400_Business_Laptop__Intel_Core_i7_8665u_3_2GHz__16GB_RAM__256GB_
+2026-04-04 11:59:24 | INFO     | models.database:73 | Inserted | id=52 name=Dell_Latitude_7490_14_inch_FHD__1920x1080__Business_Laptop_PC__Intel_Core_i5_835
+2026-04-04 11:59:24 | INFO     | routers.products:47 | Product inserted | id=52 name=Dell_Latitude_7490_14_inch_FHD__1920x1080__Business_Laptop_PC__Intel_Core_i5_835
+2026-04-04 11:59:24 | INFO     | models.database:73 | Inserted | id=53 name=Dell_Latitude_E_5550_Laptop_with_Intel_Core_i5_5th_Gen_and_4_GB_Ram
+2026-04-04 11:59:24 | INFO     | routers.products:47 | Product inserted | id=53 name=Dell_Latitude_E_5550_Laptop_with_Intel_Core_i5_5th_Gen_and_4_GB_Ram
+2026-04-04 11:59:24 | INFO     | models.database:73 | Inserted | id=54 name=Dell_Latitude_Laptop__Core_i5_500GB__4_GB____E6430_14in
+2026-04-04 11:59:24 | INFO     | routers.products:47 | Product inserted | id=54 name=Dell_Latitude_Laptop__Core_i5_500GB__4_GB____E6430_14in
+2026-04-04 11:59:24 | INFO     | models.database:73 | Inserted | id=55 name=Dell_Vostro_3500_laptop___11th_Intel_core_i7_1165G7__8GB_RAM__1TB_HDD__Nvidia_Ge
+2026-04-04 11:59:24 | INFO     | routers.products:47 | Product inserted | id=55 name=Dell_Vostro_3500_laptop___11th_Intel_core_i7_1165G7__8GB_RAM__1TB_HDD__Nvidia_Ge
+2026-04-04 11:59:24 | INFO     | models.database:73 | Inserted | id=56 name=Dell_Vostro_3515_Laptop__AMD_Ryzen_7_3700U__15_6___FHD__512GB_SSD__8GB_RAM__Rade
+2026-04-04 11:59:24 | INFO     | routers.products:47 | Product inserted | id=56 name=Dell_Vostro_3515_Laptop__AMD_Ryzen_7_3700U__15_6___FHD__512GB_SSD__8GB_RAM__Rade
+2026-04-04 11:59:24 | INFO     | models.database:73 | Inserted | id=57 name=Dell_Vostro_3530_Laptop__2023____15_6__1920x1080_FHD___Core_i5_1335U___2TB_SSD_H
+2026-04-04 11:59:24 | INFO     | routers.products:47 | Product inserted | id=57 name=Dell_Vostro_3530_Laptop__2023____15_6__1920x1080_FHD___Core_i5_1335U___2TB_SSD_H
+2026-04-04 11:59:24 | INFO     | models.database:73 | Inserted | id=58 name=Dell_Vostro_3530_Laptop__2023____15_6__1920x1080_FHD___Core_i7_1355U___1TB_SSD_H
+2026-04-04 11:59:24 | INFO     | routers.products:47 | Product inserted | id=58 name=Dell_Vostro_3530_Laptop__2023____15_6__1920x1080_FHD___Core_i7_1355U___1TB_SSD_H
+2026-04-04 11:59:24 | INFO     | models.database:73 | Inserted | id=59 name=Dell_Vostro_3530_Laptop___13th_Intel_Core_i7_1355U_10_Cores__8GB_RAM__512GB_SSD_
+2026-04-04 11:59:24 | INFO     | routers.products:47 | Product inserted | id=59 name=Dell_Vostro_3530_Laptop___13th_Intel_Core_i7_1355U_10_Cores__8GB_RAM__512GB_SSD_
+2026-04-04 11:59:25 | INFO     | models.database:73 | Inserted | id=60 name=Dell_Vostro_3530_N1601PVNB3530U10_i7_1355U_32GB_512SSD_15_6_FullHD_W11P_Portable
+2026-04-04 11:59:25 | INFO     | routers.products:47 | Product inserted | id=60 name=Dell_Vostro_3530_N1601PVNB3530U10_i7_1355U_32GB_512SSD_15_6_FullHD_W11P_Portable
+2026-04-04 11:59:25 | INFO     | models.database:73 | Inserted | id=61 name=Dell_Vostro_3530_N3404PVNB3530U08_i5_1334U_16GB_512SSD_15_6_FHD_W11P_Laptop_CNT0
+2026-04-04 11:59:25 | INFO     | routers.products:47 | Product inserted | id=61 name=Dell_Vostro_3530_N3404PVNB3530U08_i5_1334U_16GB_512SSD_15_6_FHD_W11P_Laptop_CNT0
+2026-04-04 11:59:25 | INFO     | models.database:73 | Inserted | id=62 name=Desert
+2026-04-04 11:59:25 | INFO     | routers.products:47 | Product inserted | id=62 name=Desert
+2026-04-04 11:59:25 | INFO     | models.database:73 | Inserted | id=63 name=Desert_Essence
+2026-04-04 11:59:25 | INFO     | routers.products:47 | Product inserted | id=63 name=Desert_Essence
+2026-04-04 11:59:25 | INFO     | models.database:73 | Inserted | id=64 name=Disney
+2026-04-04 11:59:25 | INFO     | routers.products:47 | Product inserted | id=64 name=Disney
+2026-04-04 11:59:25 | INFO     | models.database:73 | Inserted | id=65 name=EliteBook_745_G5_Laptop_14__FHD__AMD_Ryzen_5pro_3500U__8GB_RAM__256GB_SSD__Windo
+2026-04-04 11:59:25 | INFO     | routers.products:47 | Product inserted | id=65 name=EliteBook_745_G5_Laptop_14__FHD__AMD_Ryzen_5pro_3500U__8GB_RAM__256GB_SSD__Windo
+2026-04-04 11:59:25 | INFO     | models.database:73 | Inserted | id=66 name=ELRYZEN_English_Letter_Keychain_Transparent_Glitter_with_Silver_Foil_and_Marble_
+2026-04-04 11:59:25 | INFO     | routers.products:47 | Product inserted | id=66 name=ELRYZEN_English_Letter_Keychain_Transparent_Glitter_with_Silver_Foil_and_Marble_
+2026-04-04 11:59:25 | INFO     | models.database:73 | Inserted | id=67 name=Express_Footwear
+2026-04-04 11:59:25 | INFO     | routers.products:47 | Product inserted | id=67 name=Express_Footwear
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=68 name=Fayrouz_Jewellery
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=68 name=Fayrouz_Jewellery
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=69 name=Firefly
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=69 name=Firefly
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=70 name=For_Laptop_TheLastOfUS__1_Vinyl_Skin__13_inch_
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=70 name=For_Laptop_TheLastOfUS__1_Vinyl_Skin__13_inch_
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=71 name=G8_Professional_Laptop_15_6_Inch_Screen_11th_Gen_Core_i7_Processor_16GB_RAM_512G
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=71 name=G8_Professional_Laptop_15_6_Inch_Screen_11th_Gen_Core_i7_Processor_16GB_RAM_512G
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=72 name=Generic_45cm_Ruler
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=72 name=Generic_45cm_Ruler
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=73 name=Gennaro_De_Libero
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=73 name=Gennaro_De_Libero
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=74 name=GIGABYTE_GAMING_A16_CWH_Gaming_Notebook__16__165Hz_FullHD_16_10_IPS_Display__Int
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=74 name=GIGABYTE_GAMING_A16_CWH_Gaming_Notebook__16__165Hz_FullHD_16_10_IPS_Display__Int
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=75 name=GIGABYTE___Gaming_A16_Gaming_Laptop___165Hz_1920x1200_WUXGA___NVIDIA_GeForce_RTX
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=75 name=GIGABYTE___Gaming_A16_Gaming_Laptop___165Hz_1920x1200_WUXGA___NVIDIA_GeForce_RTX
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=76 name=Gordon_Muir
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=76 name=Gordon_Muir
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=77 name=grinta
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=77 name=grinta
+2026-04-04 11:59:26 | INFO     | models.database:73 | Inserted | id=78 name=Harlan_Coben
+2026-04-04 11:59:26 | INFO     | routers.products:47 | Product inserted | id=78 name=Harlan_Coben
+2026-04-04 11:59:27 | INFO     | models.database:73 | Inserted | id=79 name=Hb_EliteBook_840_G6_Laptop_with_Backlit_Keyboard__14__FHD_Business_Laptop__8th_G
+2026-04-04 11:59:27 | INFO     | routers.products:47 | Product inserted | id=79 name=Hb_EliteBook_840_G6_Laptop_with_Backlit_Keyboard__14__FHD_Business_Laptop__8th_G
+2026-04-04 11:59:27 | INFO     | models.database:73 | Inserted | id=80 name=Hero_Basic
+2026-04-04 11:59:27 | INFO     | routers.products:47 | Product inserted | id=80 name=Hero_Basic
+2026-04-04 11:59:27 | INFO     | models.database:73 | Inserted | id=81 name=HP_15_DW1380NIA_Laptop___15_6__FHD_Intel_Core_i5_10210U__1TB_HDD__4GB_DDR4__Inte
+2026-04-04 11:59:27 | INFO     | routers.products:47 | Product inserted | id=81 name=HP_15_DW1380NIA_Laptop___15_6__FHD_Intel_Core_i5_10210U__1TB_HDD__4GB_DDR4__Inte
+2026-04-04 11:59:27 | INFO     | models.database:73 | Inserted | id=82 name=HP_15_dw3023ne__2_GB_GDDR5_Dedicated__Display_15_6_FHD_OS_Windows_10_Home_Laptop
+2026-04-04 11:59:27 | INFO     | routers.products:47 | Product inserted | id=82 name=HP_15_dw3023ne__2_GB_GDDR5_Dedicated__Display_15_6_FHD_OS_Windows_10_Home_Laptop
+2026-04-04 11:59:27 | INFO     | models.database:73 | Inserted | id=83 name=HP_Elitebook_745_G6_14__FHD_Laptop__AMD_Ryzen_7_Pro_3700U_2_4GHz_4_0GHz__16GB_RA
+2026-04-04 11:59:27 | INFO     | routers.products:47 | Product inserted | id=83 name=HP_Elitebook_745_G6_14__FHD_Laptop__AMD_Ryzen_7_Pro_3700U_2_4GHz_4_0GHz__16GB_RA
+2026-04-04 11:59:27 | INFO     | models.database:73 | Inserted | id=84 name=HP_Elitebook_745_G6_14__Laptop__AMD_Ryzen_7_Pro_3700U_2_4GHz_4_0GHz__16GB_RAM__5
+2026-04-04 11:59:27 | INFO     | routers.products:47 | Product inserted | id=84 name=HP_Elitebook_745_G6_14__Laptop__AMD_Ryzen_7_Pro_3700U_2_4GHz_4_0GHz__16GB_RAM__5
+2026-04-04 11:59:27 | INFO     | models.database:73 | Inserted | id=85 name=HP_EliteBook_745_G6_Laptop__14_Inch_FHD_1920x1080__Notebook__AMD_Ryzen_5_3500U__
+2026-04-04 11:59:27 | INFO     | routers.products:47 | Product inserted | id=85 name=HP_EliteBook_745_G6_Laptop__14_Inch_FHD_1920x1080__Notebook__AMD_Ryzen_5_3500U__
+2026-04-04 11:59:27 | INFO     | models.database:73 | Inserted | id=86 name=HP_EliteBook_850_G5_i5__7th_Generation__512_GB_SSD_HD_8_GB_DDR4__win_10_PRO_with
+2026-04-04 11:59:27 | INFO     | routers.products:47 | Product inserted | id=86 name=HP_EliteBook_850_G5_i5__7th_Generation__512_GB_SSD_HD_8_GB_DDR4__win_10_PRO_with
+2026-04-04 11:59:27 | INFO     | models.database:73 | Inserted | id=87 name=HP_Laptop_14_em0025ne__Ryzen_5_7520U__8GB_Ram__512GB_SSD__AMD_Radeon_Graphics__1
+2026-04-04 11:59:27 | INFO     | routers.products:47 | Product inserted | id=87 name=HP_Laptop_14_em0025ne__Ryzen_5_7520U__8GB_Ram__512GB_SSD__AMD_Radeon_Graphics__1
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=88 name=HP_Laptop_15s__15s_fq5048ne___CPU__Core_i3_1215U__4GB_DDR4_1DM_3200_Graphics_Car
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=88 name=HP_Laptop_15s__15s_fq5048ne___CPU__Core_i3_1215U__4GB_DDR4_1DM_3200_Graphics_Car
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=89 name=HP_Laptop_AI_15_fd2001ne_Ultra_7_255U__16GB_Ram__1TB_SSD__Intel_Graphics__15_6__
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=89 name=HP_Laptop_AI_15_fd2001ne_Ultra_7_255U__16GB_Ram__1TB_SSD__Intel_Graphics__15_6__
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=90 name=HP_Omen_16_am0026ne_Intel_Core_Ultra_7_255H_Processor__16GB__512GB_SSD__RTX_5050
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=90 name=HP_Omen_16_am0026ne_Intel_Core_Ultra_7_255H_Processor__16GB__512GB_SSD__RTX_5050
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=91 name=HP_OmniBook_3_AI_PC15_fn0001ne__Ryzen_AI_5_330__16GB__512GB_SSD__AMD_Radeon_820M
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=91 name=HP_OmniBook_3_AI_PC15_fn0001ne__Ryzen_AI_5_330__16GB__512GB_SSD__AMD_Radeon_820M
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=92 name=HP_OmniBook_5_Flip14_fp0025ne_i5_1334U__8GB_RAM__512GB_SSD__Intel_Iris_Xe_Graphi
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=92 name=HP_OmniBook_5_Flip14_fp0025ne_i5_1334U__8GB_RAM__512GB_SSD__Intel_Iris_Xe_Graphi
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=93 name=HP_OmniBook_7_AeroNGAI_Laptop__AMD_Ryzen_AI_5_340__13_3_inch__16GB_LPDDR5x__bg10
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=93 name=HP_OmniBook_7_AeroNGAI_Laptop__AMD_Ryzen_AI_5_340__13_3_inch__16GB_LPDDR5x__bg10
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=94 name=HP_OmniBook_X_14_inch_AI_Laptop_PC__2_2K_Touch_Display__Snapdragon_X_Elite_X1E_7
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=94 name=HP_OmniBook_X_14_inch_AI_Laptop_PC__2_2K_Touch_Display__Snapdragon_X_Elite_X1E_7
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=95 name=HP_ProBook_G11_Laptop_Notebook__Intel__Core__Ultra_7_155H__16_Core__PCI_1TB_SSD_
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=95 name=HP_ProBook_G11_Laptop_Notebook__Intel__Core__Ultra_7_155H__16_Core__PCI_1TB_SSD_
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=96 name=Hp_Victus_15_fa1038ne_Gaming_Laptop___13th_Intel_i7_13700H_14_Cores__6GB_GDDR6_N
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=96 name=Hp_Victus_15_fa1038ne_Gaming_Laptop___13th_Intel_i7_13700H_14_Cores__6GB_GDDR6_N
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=97 name=Hp_Victus_15_fa1041ne_Gaming_Laptop___13th_Intel_i5_13500H_12_Cores__6GB_GDDR6_N
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=97 name=Hp_Victus_15_fa1041ne_Gaming_Laptop___13th_Intel_i5_13500H_12_Cores__6GB_GDDR6_N
+2026-04-04 11:59:28 | INFO     | models.database:73 | Inserted | id=98 name=HP_Victus_Gaming_15_fb0034ne_Laptop___Ryzen_7_5800H_8_Cores__16_GB_RAM__512_GB_S
+2026-04-04 11:59:28 | INFO     | routers.products:47 | Product inserted | id=98 name=HP_Victus_Gaming_15_fb0034ne_Laptop___Ryzen_7_5800H_8_Cores__16_GB_RAM__512_GB_S
+2026-04-04 11:59:29 | INFO     | models.database:73 | Inserted | id=99 name=Hp_Victus_Gaming_Laptop_15_fa1082wm___13th_Intel_Core_i5_13420H__NVIDIA_GeForce_
+2026-04-04 11:59:29 | INFO     | routers.products:47 | Product inserted | id=99 name=Hp_Victus_Gaming_Laptop_15_fa1082wm___13th_Intel_Core_i5_13420H__NVIDIA_GeForce_
+2026-04-04 11:59:29 | INFO     | models.database:73 | Inserted | id=100 name=HP_Victus_Gaming_Laptop_15_fb3014ne__Ryzen_7_7445HS__16GB_Ram__512GB_SSD__GF_RTX
+2026-04-04 11:59:29 | INFO     | routers.products:47 | Product inserted | id=100 name=HP_Victus_Gaming_Laptop_15_fb3014ne__Ryzen_7_7445HS__16GB_Ram__512GB_SSD__GF_RTX
+2026-04-04 11:59:29 | INFO     | models.database:73 | Inserted | id=101 name=HP_Victus_Gaming_Laptop_15_fb3015ne_Ryzen_7_7445HS__16GB_Ram__512GB_SSD__RTX_405
+2026-04-04 11:59:29 | INFO     | routers.products:47 | Product inserted | id=101 name=HP_Victus_Gaming_Laptop_15_fb3015ne_Ryzen_7_7445HS__16GB_Ram__512GB_SSD__RTX_405
+2026-04-04 11:59:29 | INFO     | models.database:73 | Inserted | id=102 name=Hp_Victus_Gaming_Laptop___13th_Intel_i5_13420H_8_Cores__6GB_GDDR6_NVIDIA_GeForce
+2026-04-04 11:59:29 | INFO     | routers.products:47 | Product inserted | id=102 name=Hp_Victus_Gaming_Laptop___13th_Intel_i5_13420H_8_Cores__6GB_GDDR6_NVIDIA_GeForce
+2026-04-04 11:59:29 | INFO     | models.database:73 | Inserted | id=103 name=Human_Development_and_Training_Program_Calendar_and_T_O_T_Programs
+2026-04-04 11:59:29 | INFO     | routers.products:47 | Product inserted | id=103 name=Human_Development_and_Training_Program_Calendar_and_T_O_T_Programs
+2026-04-04 11:59:29 | INFO     | models.database:73 | Inserted | id=104 name=IdeaTab_Dimensity_6300__RAM_8GB__Storage_128GB__11_5__2_5K_IPS_500_nits_90HZ__Re
+2026-04-04 11:59:29 | INFO     | routers.products:47 | Product inserted | id=104 name=IdeaTab_Dimensity_6300__RAM_8GB__Storage_128GB__11_5__2_5K_IPS_500_nits_90HZ__Re
+2026-04-04 11:59:29 | INFO     | models.database:73 | Inserted | id=105 name=Igloo_Books_Ltd
+2026-04-04 11:59:29 | INFO     | routers.products:47 | Product inserted | id=105 name=Igloo_Books_Ltd
+2026-04-04 11:59:29 | INFO     | models.database:73 | Inserted | id=106 name=Ingco
+2026-04-04 11:59:29 | INFO     | routers.products:47 | Product inserted | id=106 name=Ingco
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=107 name=IQ_T
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=107 name=IQ_T
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=108 name=ISTANBUL_MODEL
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=108 name=ISTANBUL_MODEL
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=109 name=Itzik_Ben_Gan
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=109 name=Itzik_Ben_Gan
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=110 name=Jason_Rohan
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=110 name=Jason_Rohan
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=111 name=JAZZEEL
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=111 name=JAZZEEL
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=112 name=Jellies
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=112 name=Jellies
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=113 name=John_Patrick_Green
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=113 name=John_Patrick_Green
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=114 name=Keychain_Letter_T_Shape_English_Keychain_Epoxy_Resin_Multicolor_Unique_and_Attra
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=114 name=Keychain_Letter_T_Shape_English_Keychain_Epoxy_Resin_Multicolor_Unique_and_Attra
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=115 name=KEY_KEY_14MM_KING_TOOLS_T
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=115 name=KEY_KEY_14MM_KING_TOOLS_T
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=116 name=KJ_Keep_Joy
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=116 name=KJ_Keep_Joy
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=117 name=Latitude_7490_14__FHD__1920x1080__Business_Laptop_Core_i5_8350U__16GB_DDR4_RAM__
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=117 name=Latitude_7490_14__FHD__1920x1080__Business_Laptop_Core_i5_8350U__16GB_DDR4_RAM__
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=118 name=Latitude_7490_Laptop___14__1920x1080_FHD___Core_i7_8250U___1TB_SSD_Hard_Drive___
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=118 name=Latitude_7490_Laptop___14__1920x1080_FHD___Core_i7_8250U___1TB_SSD_Hard_Drive___
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=119 name=Latitude_Dell_E6420_14_LED_Intel_Core_i5_i52520M_2_50gHz_4GB_DDR3_320GB_Hdd_Dvd_
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=119 name=Latitude_Dell_E6420_14_LED_Intel_Core_i5_i52520M_2_50gHz_4GB_DDR3_320GB_Hdd_Dvd_
+2026-04-04 11:59:30 | INFO     | models.database:73 | Inserted | id=120 name=Latitude_E_5470_Laptop_with_Core_i5_6th_Gen___14in_8_0GB_RAM_256_SSD
+2026-04-04 11:59:30 | INFO     | routers.products:47 | Product inserted | id=120 name=Latitude_E_5470_Laptop_with_Core_i5_6th_Gen___14in_8_0GB_RAM_256_SSD
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=121 name=Lenovo_IdeaPad_1__CPU__Intel__Core__i7_1255U__8GB_Soldered_DDR4_3200__Display__1
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=121 name=Lenovo_IdeaPad_1__CPU__Intel__Core__i7_1255U__8GB_Soldered_DDR4_3200__Display__1
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=122 name=Lenovo_IdeaPad_5_2_in_1_14IRH9_Core_i7_13620H__16GB_RAM__512GB_SSD__Intel_UHD_Gr
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=122 name=Lenovo_IdeaPad_5_2_in_1_14IRH9_Core_i7_13620H__16GB_RAM__512GB_SSD__Intel_UHD_Gr
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=123 name=Lenovo_IdeaPad_Slim_3_15IRH10_Intel_Core_i5_13420H__16GB_DDR5__512GB_SSD__15_3__
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=123 name=Lenovo_IdeaPad_Slim_3_15IRH10_Intel_Core_i5_13420H__16GB_DDR5__512GB_SSD__15_3__
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=124 name=Lenovo_Ideapad_Slim_3_15IRH10_Laptop_Intel_Core_i5_13420H__16GB_RAM__512GB_SSD_I
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=124 name=Lenovo_Ideapad_Slim_3_15IRH10_Laptop_Intel_Core_i5_13420H__16GB_RAM__512GB_SSD_I
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=125 name=Lenovo_IdeaPad_Slim_3_15IRH8_Laptop___15_6__FHD_Intel_Core_i7_13620H_16GB_RAM_51
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=125 name=Lenovo_IdeaPad_Slim_3_15IRH8_Laptop___15_6__FHD_Intel_Core_i7_13620H_16GB_RAM_51
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=126 name=Lenovo_IP_Slim_15IRH8__Ci5_13420H__8GB__512GB_SSD__Intel_UHD__15_3__WUXGA_1920_x
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=126 name=Lenovo_IP_Slim_15IRH8__Ci5_13420H__8GB__512GB_SSD__Intel_UHD__15_3__WUXGA_1920_x
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=127 name=Lenovo_IP_Slim_15IRU8_Ci3_1315U__8GB__256GB_SSD__Intel_UHD__15_6__FHD__250nits__
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=127 name=Lenovo_IP_Slim_15IRU8_Ci3_1315U__8GB__256GB_SSD__Intel_UHD__15_6__FHD__250nits__
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=128 name=Lenovo_Legion_5_15IAH7_Laptop_2th_Intel_Core_i7_12700H_14Cores__16GB_RAM_DDR5_48
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=128 name=Lenovo_Legion_5_15IAH7_Laptop_2th_Intel_Core_i7_12700H_14Cores__16GB_RAM_DDR5_48
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=129 name=Lenovo_Legion_5_15IRX10_Gaming_Laptop_Intel_Core_i7_13650HX__16GB_RAM_1TB_SSD__R
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=129 name=Lenovo_Legion_5_15IRX10_Gaming_Laptop_Intel_Core_i7_13650HX__16GB_RAM_1TB_SSD__R
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=130 name=Lenovo_Legion_Pro_7_16IAX10H_Gaming_Laptop_Intel_Core_Ultra_9_275HX__64GB_RAM__2
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=130 name=Lenovo_Legion_Pro_7_16IAX10H_Gaming_Laptop_Intel_Core_Ultra_9_275HX__64GB_RAM__2
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=131 name=Lenovo_LOQ_15AHP10_Gaming_Laptop_AMD_Ryzen__7_250__16GB_RAM__512GB_SSD__RTX_5050
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=131 name=Lenovo_LOQ_15AHP10_Gaming_Laptop_AMD_Ryzen__7_250__16GB_RAM__512GB_SSD__RTX_5050
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=132 name=Lenovo_LOQ_15IAX9E__Essential__Gaming__Intel_Core_i5_12450HX__NVIDIA_GeForce_RTX
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=132 name=Lenovo_LOQ_15IAX9E__Essential__Gaming__Intel_Core_i5_12450HX__NVIDIA_GeForce_RTX
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=133 name=Lenovo_LOQ_15IAX9E__Essential__Gaming___Intel_Core_i5_12450HX__NVIDIA_GeForce_RT
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=133 name=Lenovo_LOQ_15IAX9E__Essential__Gaming___Intel_Core_i5_12450HX__NVIDIA_GeForce_RT
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=134 name=Lenovo_LOQ_15IAX9_Gaming_Laptop__Intel_Core_i5_12450HX__12GB_RAM__512GB_SSD__RTX
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=134 name=Lenovo_LOQ_15IAX9_Gaming_Laptop__Intel_Core_i5_12450HX__12GB_RAM__512GB_SSD__RTX
+2026-04-04 11:59:31 | INFO     | models.database:73 | Inserted | id=135 name=Lenovo_LOQ_15IAX9_Gaming_Laptop__Intel_Core_i5_12600HX__16GB_RAM_512GB_SSD__RTX_
+2026-04-04 11:59:31 | INFO     | routers.products:47 | Product inserted | id=135 name=Lenovo_LOQ_15IAX9_Gaming_Laptop__Intel_Core_i5_12600HX__16GB_RAM_512GB_SSD__RTX_
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=136 name=Lenovo_LOQ_15IAX9_Gaming_Laptop__Intel_Core_i5_13450HX__16GB_RAM_512GB_SSD__RTX_
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=136 name=Lenovo_LOQ_15IAX9_Gaming_Laptop__Intel_Core_i5_13450HX__16GB_RAM_512GB_SSD__RTX_
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=137 name=Lenovo_Loq_15IAX9_Gaming__Core_i5_13450HX__16GB_Ram__512GB_SSD__RTX_3050_6GB__15
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=137 name=Lenovo_Loq_15IAX9_Gaming__Core_i5_13450HX__16GB_Ram__512GB_SSD__RTX_3050_6GB__15
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=138 name=Lenovo_LOQ_15IRH8_Gaming_Laptop___i7_13620H_10_Cores__AI_Chip__LA1__NVIDIA_GeFor
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=138 name=Lenovo_LOQ_15IRH8_Gaming_Laptop___i7_13620H_10_Cores__AI_Chip__LA1__NVIDIA_GeFor
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=139 name=Lenovo_LOQ_15IRX10_Gaming_Laptop__Intel_Core_i7_13700HX__16GB_RAM__512GB_SSD__RT
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=139 name=Lenovo_LOQ_15IRX10_Gaming_Laptop__Intel_Core_i7_13700HX__16GB_RAM__512GB_SSD__RT
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=140 name=Lenovo_LOQ_15IRX9_Gaming_Laptop___13th_Intel_Core_i7_13650HX_14_Cores__AI_Chip__
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=140 name=Lenovo_LOQ_15IRX9_Gaming_Laptop___13th_Intel_Core_i7_13650HX_14_Cores__AI_Chip__
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=141 name=Lenovo_LOQ_15IRX9_Gaming_Laptop___13th_Intel_Core_i7_13650HX__16GB_DDR5_RAM__1TB
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=141 name=Lenovo_LOQ_15IRX9_Gaming_Laptop___13th_Intel_Core_i7_13650HX__16GB_DDR5_RAM__1TB
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=142 name=Lenovo_LOQ_15IRX9_Gaming_Laptop___13th_Intel_Core_i7_13650HX__16GB_DDR5_RAM__512
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=142 name=Lenovo_LOQ_15IRX9_Gaming_Laptop___13th_Intel_Core_i7_13650HX__16GB_DDR5_RAM__512
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=143 name=Lenovo_Loq_Essential_15IAX9E_Gaming__Ci5_12450HX_16GB_512GB_SSD__RTX_4050_6GB_15
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=143 name=Lenovo_Loq_Essential_15IAX9E_Gaming__Ci5_12450HX_16GB_512GB_SSD__RTX_4050_6GB_15
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=144 name=Lenovo_ThinkPad_E14_G6_21M7002NGE___14__WUXGA__Intel_Ultra_5_125U__16GB__512GB__
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=144 name=Lenovo_ThinkPad_E14_G6_21M7002NGE___14__WUXGA__Intel_Ultra_5_125U__16GB__512GB__
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=145 name=Lenovo_ThinkPad_E14_Gen_6__Intel__14__Display_Intel_Core_Ultra_5_125U_2X_8GB_SO_
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=145 name=Lenovo_ThinkPad_E14_Gen_6__Intel__14__Display_Intel_Core_Ultra_5_125U_2X_8GB_SO_
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=146 name=Lenovo_ThinkPad_E16_Business_Laptop_16_0__IPS_FHD___WVA_Display__10_Core__Intel_
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=146 name=Lenovo_ThinkPad_E16_Business_Laptop_16_0__IPS_FHD___WVA_Display__10_Core__Intel_
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=147 name=Lenovo_ThinkPad_E16_Gen_1_16__WUXGA__1920X1200__IPS_Laptop___Intel_i7_1355U_10_C
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=147 name=Lenovo_ThinkPad_E16_Gen_1_16__WUXGA__1920X1200__IPS_Laptop___Intel_i7_1355U_10_C
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=148 name=Letter_T_Balloon___Silver
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=148 name=Letter_T_Balloon___Silver
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=149 name=MADYOS
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=149 name=MADYOS
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=150 name=Mathematics_Intervention_Activities_Grade_5_Book_T
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=150 name=Mathematics_Intervention_Activities_Grade_5_Book_T
+2026-04-04 11:59:32 | INFO     | models.database:73 | Inserted | id=151 name=Medium_Notebook___Multi_Color_255
+2026-04-04 11:59:32 | INFO     | routers.products:47 | Product inserted | id=151 name=Medium_Notebook___Multi_Color_255
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=152 name=Medium_Notebook___Multi_Color_256
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=152 name=Medium_Notebook___Multi_Color_256
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=153 name=Medium_Notebook___Multi_Color_313
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=153 name=Medium_Notebook___Multi_Color_313
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=154 name=Men_s_Casual_Running_Shoes___Grey___20257ORASPR22_SHOES___Lightweight__Comfortab
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=154 name=Men_s_Casual_Running_Shoes___Grey___20257ORASPR22_SHOES___Lightweight__Comfortab
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=155 name=Men_s_Casual_Shoes___Premium_Leather___Lightweight___Slip_Resistant___Colors__Wh
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=155 name=Men_s_Casual_Shoes___Premium_Leather___Lightweight___Slip_Resistant___Colors__Wh
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=156 name=Men_s_Casual_Sneakers___Special_Sizes__Big_Size_46___47___48____Premium_Quality_
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=156 name=Men_s_Casual_Sneakers___Special_Sizes__Big_Size_46___47___48____Premium_Quality_
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=157 name=Men_s_Classic_Leather_Sneakers_with_Thick_White_Sole___Casual_Fashion_Streetwear
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=157 name=Men_s_Classic_Leather_Sneakers_with_Thick_White_Sole___Casual_Fashion_Streetwear
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=158 name=Men_s_Hiking_Sneakers_Imported_High_Quality___Fashion_Design___Breathable_Suede_
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=158 name=Men_s_Hiking_Sneakers_Imported_High_Quality___Fashion_Design___Breathable_Suede_
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=159 name=Mintra
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=159 name=Mintra
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=160 name=Monica_Sweeney
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=160 name=Monica_Sweeney
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=161 name=morinella
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=161 name=morinella
+2026-04-04 11:59:33 | INFO     | models.database:73 | Inserted | id=162 name=MQBMQB
+2026-04-04 11:59:33 | INFO     | routers.products:47 | Product inserted | id=162 name=MQBMQB
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=163 name=MSI_Claw_8_AI__Laptop_Gaming_Computer__8__FHD__120Hz_Display__Intel_Core_Ultra_7
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=163 name=MSI_Claw_8_AI__Laptop_Gaming_Computer__8__FHD__120Hz_Display__Intel_Core_Ultra_7
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=164 name=MSI_Modern_B4MW_Laptop__AMD_R5_4500U__8GB_Ram__256GB_Ssd__Radeon_Graphics__14in_
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=164 name=MSI_Modern_B4MW_Laptop__AMD_R5_4500U__8GB_Ram__256GB_Ssd__Radeon_Graphics__14in_
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=165 name=M_D__Newberg__Andrew
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=165 name=M_D__Newberg__Andrew
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=166 name=New_Balance
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=166 name=New_Balance
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=167 name=Now_Shoes
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=167 name=Now_Shoes
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=168 name=OX
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=168 name=OX
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=169 name=Palladium
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=169 name=Palladium
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=170 name=Professional_Laptop_15_6_Inch_FHD_Display_10th_Gen_Corei7_Processor_16GB_RAM_512
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=170 name=Professional_Laptop_15_6_Inch_FHD_Display_10th_Gen_Corei7_Processor_16GB_RAM_512
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=171 name=PUMA
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=171 name=PUMA
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=172 name=Reebok
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=172 name=Reebok
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=173 name=ROMBA_SPORT
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=173 name=ROMBA_SPORT
+2026-04-04 11:59:34 | INFO     | models.database:73 | Inserted | id=174 name=Rotring
+2026-04-04 11:59:34 | INFO     | routers.products:47 | Product inserted | id=174 name=Rotring
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=175 name=Rubber_Sea_Swimming_Shoes_For_Unisex_For_Beach_And_Water_Games_And_Pool___Multi_
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=175 name=Rubber_Sea_Swimming_Shoes_For_Unisex_For_Beach_And_Water_Games_And_Pool___Multi_
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=176 name=Runner
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=176 name=Runner
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=177 name=SEGA
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=177 name=SEGA
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=178 name=SHOWDAY
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=178 name=SHOWDAY
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=179 name=Smart_Case_Cover_for_Huawei_MatePad_T10S___T10__10_1_Inch__T_10S_Stand__for_Tabl
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=179 name=Smart_Case_Cover_for_Huawei_MatePad_T10S___T10__10_1_Inch__T_10S_Stand__for_Tabl
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=180 name=S_W_A_T___DVD__2003_
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=180 name=S_W_A_T___DVD__2003_
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=181 name=Takiss_Hot___Lemon_T_Rolls_Crackers_113g____2_Pack____Takiss_Hot___Lemon_T_Rolls
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=181 name=Takiss_Hot___Lemon_T_Rolls_Crackers_113g____2_Pack____Takiss_Hot___Lemon_T_Rolls
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=182 name=Testa_Toro_TESTA_TORO
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=182 name=Testa_Toro_TESTA_TORO
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=183 name=TGK321_Wired_Mechanical_Gaming_Keyboard__PC_Compatible__60__Compact__Red_Switche
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=183 name=TGK321_Wired_Mechanical_Gaming_Keyboard__PC_Compatible__60__Compact__Red_Switche
+2026-04-04 11:59:35 | INFO     | models.database:73 | Inserted | id=184 name=TIGHT_STITCH
+2026-04-04 11:59:35 | INFO     | routers.products:47 | Product inserted | id=184 name=TIGHT_STITCH
+2026-04-04 11:59:36 | INFO     | models.database:73 | Inserted | id=185 name=TPU_Anti_Fingerprint_Carbon_Fiber_Antishock_Case_for_Reno_8T_5G__Blue_
+2026-04-04 11:59:36 | INFO     | routers.products:47 | Product inserted | id=185 name=TPU_Anti_Fingerprint_Carbon_Fiber_Antishock_Case_for_Reno_8T_5G__Blue_
+2026-04-04 11:59:36 | INFO     | models.database:73 | Inserted | id=186 name=Tuelip
+2026-04-04 11:59:36 | INFO     | routers.products:47 | Product inserted | id=186 name=Tuelip
+2026-04-04 11:59:36 | INFO     | models.database:73 | Inserted | id=187 name=T_
+2026-04-04 11:59:36 | INFO     | routers.products:47 | Product inserted | id=187 name=T_
+2026-04-04 11:59:36 | INFO     | models.database:73 | Inserted | id=188 name=T_A_L_7_A_Mens_Laptop_Backpack_15_Inch_High_Density_Oxford_Cloth_32___16___48cm
+2026-04-04 11:59:36 | INFO     | routers.products:47 | Product inserted | id=188 name=T_A_L_7_A_Mens_Laptop_Backpack_15_Inch_High_Density_Oxford_Cloth_32___16___48cm
+2026-04-04 11:59:36 | INFO     | models.database:73 | Inserted | id=189 name=t_a_l_7_a_Unisex_School_Backpack_
+2026-04-04 11:59:36 | INFO     | routers.products:47 | Product inserted | id=189 name=t_a_l_7_a_Unisex_School_Backpack_
+2026-04-04 11:59:36 | INFO     | models.database:73 | Inserted | id=190 name=T_DAGER_TGK321_60__Wired_Gaming_Mechanical_Keyboard___Red_Switch
+2026-04-04 11:59:36 | INFO     | routers.products:47 | Product inserted | id=190 name=T_DAGER_TGK321_60__Wired_Gaming_Mechanical_Keyboard___Red_Switch
+2026-04-04 11:59:36 | INFO     | models.database:73 | Inserted | id=191 name=T_link_for_drip_irrigation_systems__30_pieces_
+2026-04-04 11:59:36 | INFO     | routers.products:47 | Product inserted | id=191 name=T_link_for_drip_irrigation_systems__30_pieces_
+2026-04-04 11:59:36 | INFO     | models.database:73 | Inserted | id=192 name=T_Track_4_Piece_T_Track_Screw_Compatible_with_Large_T_Track
+2026-04-04 11:59:36 | INFO     | routers.products:47 | Product inserted | id=192 name=T_Track_4_Piece_T_Track_Screw_Compatible_with_Large_T_Track
+2026-04-04 11:59:36 | INFO     | models.database:73 | Inserted | id=193 name=T_Track_Slide_Letter_T
+2026-04-04 11:59:36 | INFO     | routers.products:47 | Product inserted | id=193 name=T_Track_Slide_Letter_T
+2026-04-04 11:59:37 | INFO     | models.database:73 | Inserted | id=194 name=T_Track_T_Nut_with_Hole_8m_5pcs
+2026-04-04 11:59:37 | INFO     | routers.products:47 | Product inserted | id=194 name=T_Track_T_Nut_with_Hole_8m_5pcs
+2026-04-04 11:59:37 | INFO     | models.database:73 | Inserted | id=195 name=T_Type_plug_connector
+2026-04-04 11:59:37 | INFO     | routers.products:47 | Product inserted | id=195 name=T_Type_plug_connector
+2026-04-04 11:59:37 | INFO     | models.database:73 | Inserted | id=196 name=T__Bamthaler
+2026-04-04 11:59:37 | INFO     | routers.products:47 | Product inserted | id=196 name=T__Bamthaler
+2026-04-04 11:59:37 | INFO     | models.database:73 | Inserted | id=197 name=T__Pullaiah
+2026-04-04 11:59:37 | INFO     | routers.products:47 | Product inserted | id=197 name=T__Pullaiah
+2026-04-04 11:59:37 | INFO     | models.database:73 | Inserted | id=198 name=Under_Armour
+2026-04-04 11:59:37 | INFO     | routers.products:47 | Product inserted | id=198 name=Under_Armour
+2026-04-04 11:59:37 | INFO     | models.database:73 | Inserted | id=199 name=UNI_T
+2026-04-04 11:59:37 | INFO     | routers.products:47 | Product inserted | id=199 name=UNI_T
+2026-04-04 11:59:37 | INFO     | models.database:73 | Inserted | id=200 name=USHOP
+2026-04-04 11:59:37 | INFO     | routers.products:47 | Product inserted | id=200 name=USHOP
+2026-04-04 11:59:37 | INFO     | models.database:73 | Inserted | id=201 name=VInITTO
+2026-04-04 11:59:37 | INFO     | routers.products:47 | Product inserted | id=201 name=VInITTO
+2026-04-04 11:59:37 | INFO     | models.database:73 | Inserted | id=202 name=Women_s_Casual_Sneakers___Premium_Materials___Very_Comfortable___Shock_Absorptio
+2026-04-04 11:59:37 | INFO     | routers.products:47 | Product inserted | id=202 name=Women_s_Casual_Sneakers___Premium_Materials___Very_Comfortable___Shock_Absorptio
+2026-04-04 11:59:38 | INFO     | models.database:73 | Inserted | id=203 name=Women_s_Leather_Block_Heeled_Pump
+2026-04-04 11:59:38 | INFO     | routers.products:47 | Product inserted | id=203 name=Women_s_Leather_Block_Heeled_Pump
+2026-04-04 11:59:38 | INFO     | models.database:73 | Inserted | id=204 name=__________T______16_
+2026-04-04 11:59:38 | INFO     | routers.products:47 | Product inserted | id=204 name=__________T______16_
+2026-04-04 11:59:38 | INFO     | models.database:73 | Inserted | id=205 name=___________TESTA_TORO
+2026-04-04 11:59:38 | INFO     | routers.products:47 | Product inserted | id=205 name=___________TESTA_TORO
+2026-04-04 11:59:38 | INFO     | models.database:73 | Inserted | id=206 name=________________________________T_SBA_90013________T_SBA_90013_
+2026-04-04 11:59:38 | INFO     | routers.products:47 | Product inserted | id=206 name=________________________________T_SBA_90013________T_SBA_90013_
+2026-04-04 13:00:09 | INFO     | models.database:73 | Inserted | id=300 name=pampers
+2026-04-04 13:00:09 | INFO     | routers.products:47 | Product inserted | id=300 name=pampers
+2026-04-04 13:01:05 | INFO     | models.database:73 | Inserted | id=301 name=pampers
+2026-04-04 13:01:05 | INFO     | routers.products:47 | Product inserted | id=301 name=pampers
+2026-04-04 13:08:14 | INFO     | main:38 | Shutting down...
+2026-04-04 13:09:05 | INFO     | main:33 | Starting up...
+2026-04-04 13:09:06 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-04 13:09:06 | INFO     | models.database:44 | Collection products already exists.
+2026-04-04 13:09:06 | INFO     | main:36 | Application ready
+2026-04-04 13:09:06 | WARNING  | routers.search:47 | Invalid request: File must be an image
+2026-04-04 13:11:00 | INFO     | routers.search:43 | Search completed | found=2
+2026-04-04 13:14:16 | INFO     | main:33 | Starting up...
+2026-04-04 13:14:16 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-04 13:14:16 | INFO     | models.database:44 | Collection products already exists.
+2026-04-04 13:14:16 | INFO     | main:36 | Application ready
+2026-04-04 13:19:09 | INFO     | routers.search:43 | Search completed | found=10
+2026-04-04 13:29:47 | INFO     | routers.search:68 | Search completed | found=9
+2026-04-04 13:30:30 | INFO     | routers.search:68 | Search completed | found=10
+2026-04-04 13:31:22 | INFO     | routers.search:68 | Search completed | found=10
+2026-04-04 13:32:10 | INFO     | routers.search:68 | Search completed | found=10

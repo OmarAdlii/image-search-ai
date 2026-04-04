@@ -2,7 +2,7 @@ import io
 from PIL import Image
 
 
-SUPPORTED_FORMATS = {"JPEG", "PNG", "WEBP", "BMP", "GIF","JPG","TIFF"}
+SUPPORTED_FORMATS = {"JPEG", "PNG", "WEBP", "BMP", "GIF","JPG","TIFF","jfif"}
 
 
 def load_image(data: bytes) -> Image.Image:

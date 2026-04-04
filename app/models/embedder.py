@@ -1,11 +1,14 @@
+import sys
+import os
+sys.path.append(os.path.abspath(r"E:\snapdeal\image_search\app"))
 import torch
 import numpy as np
 from transformers import CLIPProcessor, CLIPVisionModel
 from PIL import Image
 from loguru import logger
 from sentence_transformers import SentenceTransformer
-
 from utils.config import get_settings
+
 
 settings = get_settings()
 
@@ -27,7 +30,7 @@ class ImageTextEmbedder:
 
         # --- Image model (CLIP Vision) ---
         self.vision_model = CLIPVisionModel.from_pretrained(
-            settings.IMAGE_MODEL_NAME,
+            settings.IMAGE_MODEL_NAME, use_safetensors=True,
             ignore_mismatched_sizes=False
         )
         self.processor = CLIPProcessor.from_pretrained(
@@ -75,3 +78,4 @@ class ImageTextEmbedder:
 
 # Singleton instance
 embedder = ImageTextEmbedder()
+embedder.initialize()
