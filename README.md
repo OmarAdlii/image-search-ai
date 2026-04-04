@@ -1,111 +1,161 @@
-# 🧠 Image Search AI (Visual Product Search)
+# 🧠 Search System (Visual Product Search)
 
-This project implements an **AI-powered image search system** for e-commerce.
-Users can upload an image, and the system retrieves visually similar products using embeddings and vector search.
-
----
-
-## 🚀 Features
-
-* 🔍 Image similarity search
-* 🧠 Embeddings using CLIP
-* ⚡ Fast retrieval using Qdrant
-* 🏗️ Scalable architecture
+This repository contains an **AI-powered search system** for e-commerce. The app converts uploaded images and text queries into vector embeddings and uses Qdrant to return visually and semantically similar products.
 
 ---
 
-## 📦 Project Setup
+## 🚀 System Overview
 
-### 1️⃣ Clone the repository
+The application is built with:
 
-```bash
-git clone https://github.com/YOUR_USERNAME/image-search-ai.git
-cd image-search-ai
-```
+* `FastAPI` for the REST API
+* `CLIP` for image embeddings
+* `sentence-transformers` for text embeddings
+* `Qdrant` as the vector search engine
+* `uvicorn` as the ASGI server
 
----
+The system flow is:
 
-## 🐍 Create Virtual Environment
-
-### ▶️ On Windows
-
-```bash
-python -m venv search_env
-search_env\Scripts\activate
-```
-
-### ▶️ On Linux / Mac
-
-```bash
-python3 -m venv search_env
-source search_env/bin/activate
-```
+1. A user adds a product with an image and name.
+2. The image and text are converted to dense vectors.
+3. Vectors are stored in Qdrant with product metadata.
+4. A search query can be sent by image or text.
+5. Qdrant returns the nearest product vectors.
 
 ---
 
-## 📥 Install Requirements
+## 📦 Architecture
 
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## 🧠 Install and Run Qdrant
-
-This project uses **Qdrant** as a vector database for similarity search.
-
-### 🔹 Using Docker (Recommended)
-
-Make sure Docker is installed and running.
-
-```bash
-docker run -d ^
-  -p 6333:6333 ^
-  -p 6334:6334 ^
-  -v %cd%/qdrant_storage:/qdrant/storage ^
-  qdrant/qdrant
-```
-
-### ▶️ Alternative (Fixed Path)
-
-```bash
-docker run -d ^
-  -p 6333:6333 ^
-  -p 6334:6334 ^
-  -v E:/path/to/your/project/qdrant_storage:/qdrant/storage ^
-  qdrant/qdrant
-```
+* `app/main.py` - starts the FastAPI server and initializes the embedder and Qdrant client.
+* `app/models/embedder.py` - loads the image and text models and produces normalized embeddings.
+* `app/models/database.py` - manages Qdrant collection creation, insertion, and search.
+* `app/routers/products.py` - `/products` endpoint for inserting new products.
+* `app/routers/search.py` - `/search/image` and `/search/text` endpoints.
+* `app/utils/config.py` - loads configuration from environment variables or `.env`.
 
 ---
 
-## 🌐 Verify Qdrant is Running
+## 🔧 How It Works
 
-Open your browser:
+### Add a product
 
-```
-http://localhost:6333
-```
+`POST /products`
 
-You should see a response like:
+Form fields:
+
+* `id` - product identifier
+* `name` - product name
+* `image` - product image file
+
+The backend:
+
+* loads the uploaded image
+* preprocesses the product name
+* computes image and text embeddings
+* stores the vector pair in Qdrant
+
+### Search by image
+
+`POST /search/image`
+
+Request body:
+
+* `image` - image file
+
+The backend:
+
+* computes an image embedding
+* queries Qdrant for the closest image vectors
+* returns matching product IDs and scores
+
+### Search by text
+
+`POST /search/text`
+
+Query parameter:
+
+* `text` - search text
+
+The backend:
+
+* preprocesses the text
+* computes a text embedding
+* queries Qdrant on the text vector space
+* returns matching product IDs and scores
+
+### Health check
+
+`GET /health`
+
+Responds with:
 
 ```json
-{
-  "title": "qdrant - vector search engine"
-}
+{ "status": "ok" }
 ```
 
 ---
 
-## 🧪 Test Connection (Python)
+## 🐍 Local Development
 
-```python
-from qdrant_client import QdrantClient
+### 1. Create and activate a virtual environment
 
-client = QdrantClient("localhost", port=6333)
+Windows:
 
-print(client.get_collections())
+```bash
+python -m venv venv
+venv\Scripts\activate
 ```
+
+Linux / macOS:
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r app/requirements.txt
+```
+
+### 3. Run the app locally
+
+From the repository root:
+
+```bash
+docker-compose up --build
+```
+
+Or without Docker, from `app/`:
+
+```bash
+cd app
+uvicorn main:app --host 0.0.0.0 --port 8005
+```
+
+---
+
+## 🐳 Docker Setup
+
+This project includes a Dockerfile and `docker-compose.yml` for the API and a local Qdrant service.
+
+### Run with Docker Compose
+
+```bash
+docker-compose up --build
+```
+
+Then open:
+
+* API: `http://localhost:8005`
+* Qdrant: `http://localhost:6333`
+
+### Notes
+
+* The API listens on port `8005`.
+* Qdrant storage is persisted into `./qdrant_storage`.
+* Environment values are defined in `docker-compose.yml`.
 
 ---
 
@@ -113,31 +163,28 @@ print(client.get_collections())
 
 ```
 image_search/
-│
 ├── app/
 │   ├── main.py
-│   ├── routers/
 │   ├── models/
-│   └── utils/
-│
-├── data/
-├── notebooks/
-├── requirements.txt
-├── .env.example
-├── .gitignore
-└── README.md
+│   ├── routers/
+│   ├── utils/
+│   └── requirements.txt
+├── qdrant_storage/
+├── Dockerfile
+├── docker-compose.yml
+├── .dockerignore
+├── README.md
 ```
 
 ---
-
-
 
 ## 💡 Tech Stack
 
 * Python
 * FastAPI
-* Qdrant (Vector DB)
-* CLIP (Embeddings)
+* Qdrant
+* CLIP + Sentence Transformers
+* Docker
 
 ---
 
