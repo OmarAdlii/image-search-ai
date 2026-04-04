@@ -1,0 +1,9 @@
+[project]
+name = "image_search"
+version = "0.1.0"
+description = "Image and text search system"
+authors = [{name = "Omar Adly"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
