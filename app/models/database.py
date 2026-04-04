@@ -54,22 +54,22 @@ async def insert_product(
     if client is None:
         raise RuntimeError("Qdrant client is not initialized")
 
-    await client.upsert(  
-        collection_name=COLLECTION_NAME,
-        points=[
-            models.PointStruct(
-                id=int(id),
-                vectors={
-                    "image": image_vector.tolist(),
-                    "text": text_vector.tolist()
-                },
-                payload={
-                    "id": id,
-                    "name": name
-                }
-            )
-        ],
-    )
+    await client.upsert(
+    collection_name=COLLECTION_NAME,
+    points=[
+        models.PointStruct(
+            id=int(id),
+            vector={
+                "image": image_vector.tolist(),
+                "text": text_vector.tolist()
+            },
+            payload={
+                "id": id,
+                "name": name
+            }
+        )
+    ],
+)
     logger.info(f"Inserted | id={id} name={name}")
     return {"id": id, "name": name}
 
