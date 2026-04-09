@@ -1993,3 +1993,7 @@ vectors
 2026-04-10 01:14:28 | INFO     | routers.products:47 | Product inserted | id=7001 name=iphone17pro
 2026-04-10 01:14:58 | INFO     | routers.search:77 | Search completed | found=10
 2026-04-10 01:39:40 | INFO     | main:38 | Shutting down...
+2026-04-10 01:40:19 | INFO     | main:33 | Starting up...
+2026-04-10 01:40:20 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 01:40:20 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 01:40:20 | INFO     | main:36 | Application ready
