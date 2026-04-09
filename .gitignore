@@ -10,3 +10,4 @@ app/logs/*
 logs/
 app.log
 image_search.egg-info/
+app/test.py
