@@ -1992,3 +1992,4 @@ vectors
 2026-04-10 01:14:28 | INFO     | models.database:73 | Inserted | id=7001 name=iphone17pro
 2026-04-10 01:14:28 | INFO     | routers.products:47 | Product inserted | id=7001 name=iphone17pro
 2026-04-10 01:14:58 | INFO     | routers.search:77 | Search completed | found=10
+2026-04-10 01:39:40 | INFO     | main:38 | Shutting down...
