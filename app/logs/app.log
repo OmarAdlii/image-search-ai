@@ -1929,3 +1929,66 @@ vectors
 2026-04-10 00:37:42 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
 2026-04-10 00:37:42 | INFO     | models.database:44 | Collection products already exists.
 2026-04-10 00:37:42 | INFO     | main:36 | Application ready
+2026-04-10 00:41:07 | INFO     | main:33 | Starting up...
+2026-04-10 00:41:08 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 00:41:08 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 00:41:08 | INFO     | main:36 | Application ready
+2026-04-10 00:42:01 | INFO     | models.database:73 | Inserted | id=304 name=test1
+2026-04-10 00:42:01 | INFO     | routers.products:36 | Product inserted | id=304 name=test1
+2026-04-10 00:42:01 | INFO     | models.database:73 | Inserted | id=305 name=test2
+2026-04-10 00:42:01 | INFO     | routers.products:36 | Product inserted | id=305 name=test2
+2026-04-10 00:53:19 | INFO     | main:38 | Shutting down...
+2026-04-10 00:53:56 | INFO     | main:33 | Starting up...
+2026-04-10 00:53:56 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 00:53:56 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 00:53:56 | INFO     | main:36 | Application ready
+2026-04-10 00:54:10 | INFO     | main:38 | Shutting down...
+2026-04-10 00:54:28 | INFO     | main:33 | Starting up...
+2026-04-10 00:54:28 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 00:54:28 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 00:54:28 | INFO     | main:36 | Application ready
+2026-04-10 00:59:52 | INFO     | main:38 | Shutting down...
+2026-04-10 01:00:10 | INFO     | main:33 | Starting up...
+2026-04-10 01:00:11 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 01:00:11 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 01:00:11 | INFO     | main:36 | Application ready
+2026-04-10 01:00:27 | INFO     | main:38 | Shutting down...
+2026-04-10 01:00:45 | INFO     | main:33 | Starting up...
+2026-04-10 01:00:45 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 01:00:45 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 01:00:45 | INFO     | main:36 | Application ready
+2026-04-10 01:01:57 | INFO     | main:38 | Shutting down...
+2026-04-10 01:02:14 | INFO     | main:33 | Starting up...
+2026-04-10 01:02:14 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 01:02:14 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 01:02:14 | INFO     | main:36 | Application ready
+2026-04-10 01:02:38 | INFO     | main:38 | Shutting down...
+2026-04-10 01:02:56 | INFO     | main:33 | Starting up...
+2026-04-10 01:02:56 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 01:02:56 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 01:02:56 | INFO     | main:36 | Application ready
+2026-04-10 01:05:41 | INFO     | main:38 | Shutting down...
+2026-04-10 01:05:59 | INFO     | main:33 | Starting up...
+2026-04-10 01:05:59 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 01:05:59 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 01:05:59 | INFO     | main:36 | Application ready
+2026-04-10 01:06:20 | INFO     | main:38 | Shutting down...
+2026-04-10 01:06:48 | INFO     | main:33 | Starting up...
+2026-04-10 01:06:48 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 01:06:49 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 01:06:49 | INFO     | main:36 | Application ready
+2026-04-10 01:10:11 | INFO     | main:38 | Shutting down...
+2026-04-10 01:10:31 | INFO     | main:33 | Starting up...
+2026-04-10 01:10:31 | INFO     | models.database:24 | Qdrant client initialized: http://localhost:6333
+2026-04-10 01:10:31 | INFO     | models.database:44 | Collection products already exists.
+2026-04-10 01:10:31 | INFO     | main:36 | Application ready
+2026-04-10 01:10:49 | INFO     | routers.search:119 | Search completed | found=10
+2026-04-10 01:11:19 | INFO     | routers.search:119 | Search completed | found=10
+2026-04-10 01:11:33 | INFO     | routers.search:77 | Search completed | found=10
+2026-04-10 01:11:56 | INFO     | routers.search:52 | Search completed | found=10
+2026-04-10 01:12:15 | INFO     | routers.search:52 | Search completed | found=10
+2026-04-10 01:14:28 | INFO     | models.database:73 | Inserted | id=700 name=iphone17
+2026-04-10 01:14:28 | INFO     | routers.products:47 | Product inserted | id=700 name=iphone17
+2026-04-10 01:14:28 | INFO     | models.database:73 | Inserted | id=7001 name=iphone17pro
+2026-04-10 01:14:28 | INFO     | routers.products:47 | Product inserted | id=7001 name=iphone17pro
+2026-04-10 01:14:58 | INFO     | routers.search:77 | Search completed | found=10
