@@ -20,36 +20,63 @@ embedder = ImageTextEmbedder()
 embedder.initialize()
 
 
+async def _process_single(id: str, name: str, image: UploadFile) -> dict:
+    """Process and insert a single product."""
+    image_bytes = await image.read()
+    img = load_image(image_bytes)
+    processed_text = pre.process(name)
+
+    loop = asyncio.get_event_loop()
+    text_vector, img_vector = await asyncio.gather(
+        loop.run_in_executor(_executor, embedder.embed_text, processed_text),
+        loop.run_in_executor(_executor, embedder.embed_image, img),
+    )
+
+    result = await insert_product(id, name, img_vector, text_vector)
+    logger.info(f"Product inserted | id={result['id']} name={name}")
+    return result
+
+
 @router.post("/", status_code=201)
-async def add_product(
-    id: str = Form(...),
-    name: str = Form(...),
-    image: UploadFile = File(...),
+async def add_products_batch(
+    ids: list[str] = Form(...),
+    names: list[str] = Form(...),
+    images: list[UploadFile] = File(...),
 ):
-    try:
-        # Read image file
-        image_bytes = await image.read()
-        img = load_image(image_bytes)
-
-        # Preprocess text
-        processed_text = pre.process(name)
-
-        # Offload CPU‑bound embedding tasks to a thread pool
-        loop = asyncio.get_event_loop()
-        text_vector, img_vector = await asyncio.gather(
-            loop.run_in_executor(_executor, embedder.embed_text, processed_text),
-            loop.run_in_executor(_executor, embedder.embed_image, img),
+    # ── Validate all lists are the same length ──────────────────────────────
+    if not (len(ids) == len(names) == len(images)):
+        raise HTTPException(
+            status_code=400,
+            detail=f"Mismatched inputs: ids={len(ids)}, names={len(names)}, images={len(images)}",
         )
 
-        # Insert into database (async)
-        result = await insert_product(id, name, img_vector, text_vector)
+    if len(ids) == 0:
+        raise HTTPException(status_code=400, detail="Batch must contain at least one product.")
 
-        logger.info(f"Product inserted | id={result['id']} name={name}")
-        return result
+    # ── Process all products concurrently ───────────────────────────────────
+    tasks = [
+        _process_single(id, name, image)
+        for id, name, image in zip(ids, names, images)
+    ]
 
-    except ValueError as e:
-        logger.warning(f"Invalid image: {e}")
-        raise HTTPException(status_code=400, detail=str(e))
-    except Exception as e:
-        logger.error(f"Failed to insert product: {e}")
-        raise HTTPException(status_code=500, detail="Internal server error")
+    results = await asyncio.gather(*tasks, return_exceptions=True)
+
+    # ── Separate successes from failures ────────────────────────────────────
+    successes, failures = [], []
+
+    for i, result in enumerate(results):
+        if isinstance(result, Exception):
+            logger.warning(f"Failed to insert product id={ids[i]}: {result}")
+            failures.append({"id": ids[i], "error": str(result)})
+        else:
+            successes.append(result)
+
+    if failures and not successes:
+        raise HTTPException(status_code=500, detail={"message": "All products failed.", "failures": failures})
+
+    return {
+        "inserted": len(successes),
+        "failed": len(failures),
+        "results": successes,
+        "errors": failures,
+    }
