@@ -1,7 +1,7 @@
 import asyncio
 from concurrent.futures import ThreadPoolExecutor
 
-from fastapi import APIRouter, File, HTTPException, Query, UploadFile
+from fastapi import APIRouter, File, HTTPException, Query, UploadFile, Depends, Header
 from loguru import logger
 
 from models.database import search_similar_image, search_similar_text
@@ -12,16 +12,22 @@ from utils.image_processing import load_image
 from utils.text_processing import TextPreprocessor
 
 
-router = APIRouter(prefix="/search", tags=["search"])
+
 settings = get_settings()
 
+API_KEY = settings.API_KEY
 
+async def verify_api_key(x_api_key: str = Header(...)):
+    if x_api_key != API_KEY:
+        raise HTTPException(status_code=401, detail="Unauthorized") 
+    
+    
 _executor = ThreadPoolExecutor(max_workers=settings.EMBED_WORKERS)
 
 pre = TextPreprocessor()
 embedder.initialize()
 
-
+router = APIRouter(prefix="/search", tags=["search"], dependencies=[Depends(verify_api_key)])
 @router.post("/image")
 async def search_products_image(
     image: UploadFile = File(...),

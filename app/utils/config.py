@@ -9,7 +9,6 @@ class Settings(BaseSettings):
     SIMILARITY_THRESHOLD: float
     TOP_K: int
     QDRANT_URL: str | None = None
-    QDRANT_API_KEY: str | None = None
     LOG_LEVEL: str
     DB_POOL_MIN: int 
     DB_POOL_MAX: int 
@@ -27,6 +26,10 @@ class Settings(BaseSettings):
     OPENAI_API_KEY: str 
     GEMINI_API_KEY: str 
     MUNSIT_API_KEY: str 
+    QDRANT__SERVICE__API_KEY: str | None = None 
+
+
+    API_KEY: str
     @property
     def MAX_FILE_SIZE_BYTES(self) -> float:
         return self.MAX_FILE_SIZE_MB * 1024 * 1024

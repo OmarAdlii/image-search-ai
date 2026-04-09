@@ -1,7 +1,7 @@
 import asyncio
 from concurrent.futures import ThreadPoolExecutor
 
-from fastapi import APIRouter, File, Form, HTTPException, UploadFile
+from fastapi import APIRouter, File, Form, HTTPException, UploadFile, Depends, Header
 from loguru import logger
 
 from models.database import insert_product
@@ -10,8 +10,18 @@ from utils.config import get_settings
 from utils.image_processing import load_image
 from utils.text_processing import TextPreprocessor
 
-router = APIRouter(prefix="/products", tags=["products"])
+
+
+
 settings = get_settings()
+
+
+
+API_KEY = settings.API_KEY
+
+async def verify_api_key(x_api_key: str = Header(...)):
+    if x_api_key != API_KEY:
+        raise HTTPException(status_code=401, detail="Unauthorized")
 
 pre = TextPreprocessor()
 _executor = ThreadPoolExecutor(max_workers=settings.EMBED_WORKERS)
@@ -19,6 +29,7 @@ _executor = ThreadPoolExecutor(max_workers=settings.EMBED_WORKERS)
 embedder = ImageTextEmbedder()
 embedder.initialize()
 
+router = APIRouter(prefix="/products", tags=["products"], dependencies=[Depends(verify_api_key)])
 
 async def _process_single(id: str, name: str, image: UploadFile) -> dict:
     """Process and insert a single product."""
