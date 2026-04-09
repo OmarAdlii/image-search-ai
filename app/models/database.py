@@ -16,7 +16,7 @@ async def init_client() -> None:
     if settings.QDRANT_URL:
         client = AsyncQdrantClient(
             url=settings.QDRANT_URL,
-            api_key=getattr(settings, "QDRANT_API_KEY", None),
+            api_key=getattr(settings, "QDRANT__SERVICE__API_KEY", None),
         )
     else:
         client = AsyncQdrantClient(host="localhost", port=6333)
