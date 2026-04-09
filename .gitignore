@@ -11,3 +11,6 @@ logs/
 app.log
 image_search.egg-info/
 app/test.py
+app/logs/app.log
+data/5947156204483517010.ogg
+data/Recording.m4a
