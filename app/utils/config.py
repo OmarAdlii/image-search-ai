@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     
     STT_PROVIDER: str = "openai"            # openai | gemini | munsit
     STT_MODEL: str = "whisper-1"             # openai: whisper-1 | gemini: gemini-2.0-flash | munsit: munsit-1
-    STT_LANGUAGE: str = "ar"                 # ar | en | both  (munsit: Arabic only)
+    STT_LANGUAGE: str                  # ar | en | both  (munsit: Arabic only)
     MAX_FILE_SIZE_MB: float = 25.0
     ALLOWED_AUDIO_TYPES: list[str] = ["audio/mpeg", "audio/wav", "audio/webm", "audio/ogg", "audio/mp4", "audio/flac"]
 

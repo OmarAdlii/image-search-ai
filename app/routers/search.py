@@ -1,7 +1,7 @@
 import asyncio
 from concurrent.futures import ThreadPoolExecutor
 
-from fastapi import APIRouter, File, HTTPException, Query, UploadFile, Depends, Header
+from fastapi import APIRouter, File, HTTPException, Query, UploadFile, Depends, Header, Form
 from loguru import logger
 
 from models.database import search_similar_image, search_similar_text
@@ -88,7 +88,7 @@ async def search_products_text(
 @router.post("/speech")
 async def search_products_speech(
     file: UploadFile = File(...),
-    language: Language = "ar",
+    language: Language =Form("ar"),
 ):
     try:
         audio_bytes = await file.read()
@@ -116,7 +116,7 @@ async def search_products_speech(
         results = await search_similar_text(vector)
 
         logger.info(f"Search completed | found={len(results)}")
-        return {"count": len(results),"Text": text, "results": results}
+        return {"count": len(results),"Text": text,"language": language, "results": results}
 
     except AudioValidationError as e:
         logger.warning(f"Invalid audio: {e}")

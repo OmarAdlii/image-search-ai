@@ -180,21 +180,9 @@ class STTService:
         audio_bytes: bytes,
         filename: str = "audio.wav",
         content_type: str = "",
-        language: Language = settings.STT_LANGUAGE,
+        language: str | None = None,
     ) -> dict:
-        """
-        Validates and transcribes audio bytes using the configured provider.
 
-        Returns:
-            {
-                "provider": str,
-                "model": str,
-                "language": "ar" | "en" | "both",
-                "text": str,            # present when language != "both"
-                "arabic": str,          # present when language == "both"
-                "english": str,         # present when language == "both"
-            }
-        """
         self.validate_audio(audio_bytes, content_type, filename)
 
         base_result = {"provider": settings.STT_PROVIDER, "model": settings.STT_MODEL, "language": language}
