@@ -18,3 +18,4 @@ app/logs/app.log
 app/logs/*
 app/logs/app.log
 .gitignore
+image_search.egg-info
