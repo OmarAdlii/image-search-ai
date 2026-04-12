@@ -16,3 +16,5 @@ data/5947156204483517010.ogg
 data/Recording.m4a
 app/logs/app.log
 app/logs/*
+app/logs/app.log
+.gitignore

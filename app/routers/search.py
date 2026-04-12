@@ -35,8 +35,7 @@ async def search_products_image(
     try:
         # Read and validate image
         image_bytes = await image.read()
-        if not image.content_type.startswith("image/"):
-            raise ValueError("File must be an image")
+        
         if not image_bytes:
             raise ValueError("Empty file")
 
@@ -117,7 +116,7 @@ async def search_products_speech(
         results = await search_similar_text(vector)
 
         logger.info(f"Search completed | found={len(results)}")
-        return {"count": len(results), "results": results}
+        return {"count": len(results),"Text": text, "results": results}
 
     except AudioValidationError as e:
         logger.warning(f"Invalid audio: {e}")

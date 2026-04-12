@@ -116,18 +116,12 @@ source venv/bin/activate
 ### 2. Install dependencies
 
 ```bash
-pip install -r app/requirements.txt
+pip install -r requirements.txt
 ```
 
 ### 3. Run the app locally
 
 From the repository root:
-
-```bash
-docker-compose up --build
-```
-
-Or without Docker, from `app/`:
 
 ```bash
 cd app
@@ -138,24 +132,54 @@ uvicorn main:app --host 0.0.0.0 --port 8005
 
 ## 🐳 Docker Setup
 
-This project includes a Dockerfile and `docker-compose.yml` for the API and a local Qdrant service.
+This project includes a `Dockerfile`, `docker-compose.yml`, and `.dockerignore` file.
 
-### Run with Docker Compose
+### Build and run with Docker Compose
+
+From the repository root:
 
 ```bash
 docker-compose up --build
 ```
 
-Then open:
+The Compose service explicitly runs the server from the `app` folder before starting Uvicorn:
+
+```bash
+cd app && uvicorn main:app --host 0.0.0.0 --port 8005
+```
+
+### Endpoints
 
 * API: `http://localhost:8005`
 * Qdrant: `http://localhost:6333`
+
+### Search options
+
+* `POST /search/image` — file upload for visual search
+* `POST /search/text?text=...` — text search query
+* `POST /search/speech` — speech search by audio upload
+
+### Speech search usage
+
+Upload an audio file with the `file` field and optionally choose:
+
+* `language=ar`
+* `language=en`
+* `language=both`
+
+Example with `curl`:
+
+```bash
+curl -X POST "http://localhost:8005/search/speech?language=ar" \
+  -H "x-api-key: YOUR_API_KEY" \
+  -F "file=@speech.wav"
+```
 
 ### Notes
 
 * The API listens on port `8005`.
 * Qdrant storage is persisted into `./qdrant_storage`.
-* Environment values are defined in `docker-compose.yml`.
+* Environment values are loaded from `app/.env`.
 
 ---
 
@@ -167,13 +191,12 @@ image_search/
 │   ├── main.py
 │   ├── models/
 │   ├── routers/
-│   ├── utils/
-│   └── requirements.txt
-├── qdrant_storage/
+│   └── utils/
 ├── Dockerfile
 ├── docker-compose.yml
 ├── .dockerignore
 ├── README.md
+├── requirements.txt
 ```
 
 ---
